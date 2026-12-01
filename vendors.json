@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-11-30T20:51:28.821079+00:00",
+  "generated_at": "2026-12-01T10:26:12.945801+00:00",
   "count": 30,
   "vendors": [
     {
@@ -26,7 +26,7 @@
       ],
       "website": "https://www.aliyun.com",
       "api_docs": "https://help.aliyun.com/zh/model-studio/model-pricing",
-      "model_count": 288,
+      "model_count": 285,
       "currencies": [
         "CNY",
         "USD"
@@ -75,7 +75,7 @@
       ],
       "website": "https://ai.google",
       "api_docs": "https://ai.google.dev/gemini-api/docs/models",
-      "model_count": 158,
+      "model_count": 159,
       "currencies": [
         "USD"
       ],
@@ -120,7 +120,7 @@
       ],
       "website": "https://mistral.ai",
       "api_docs": "https://docs.mistral.ai/models",
-      "model_count": 88,
+      "model_count": 86,
       "currencies": [
         "USD"
       ],
@@ -165,7 +165,7 @@
       ],
       "website": "https://www.deepseek.com",
       "api_docs": "https://api-docs.deepseek.com/quick_start/pricing",
-      "model_count": 66,
+      "model_count": 64,
       "currencies": [
         "CNY",
         "USD"
@@ -195,34 +195,13 @@
       ],
       "website": "https://www.zhipuai.cn",
       "api_docs": "https://docs.bigmodel.cn/cn/guide/models/overview",
-      "model_count": 57,
+      "model_count": 55,
       "currencies": [
         "CNY",
         "USD"
       ],
       "region": "cn",
       "cn": true,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
-      "id": "nvidia",
-      "name": "NVIDIA",
-      "aliases": [
-        "nemotron",
-        "nvidia",
-        "nvidia-ai",
-        "nvidia-nim"
-      ],
-      "website": "https://www.nvidia.com",
-      "api_docs": "https://docs.api.nvidia.com/nim/docs/introduction",
-      "model_count": 46,
-      "currencies": [
-        "USD"
-      ],
-      "region": "global",
-      "cn": false,
       "own": false,
       "aggregator": false,
       "source": "manual"
@@ -240,6 +219,27 @@
       "website": "https://www.anthropic.com",
       "api_docs": "https://platform.claude.com/docs/en/models/overview",
       "model_count": 45,
+      "currencies": [
+        "USD"
+      ],
+      "region": "global",
+      "cn": false,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "aliases": [
+        "nemotron",
+        "nvidia",
+        "nvidia-ai",
+        "nvidia-nim"
+      ],
+      "website": "https://www.nvidia.com",
+      "api_docs": "https://docs.api.nvidia.com/nim/docs/introduction",
+      "model_count": 44,
       "currencies": [
         "USD"
       ],
@@ -268,7 +268,7 @@
       ],
       "website": "https://www.volcengine.com",
       "api_docs": "https://www.volcengine.com/docs/82379/1263482",
-      "model_count": 39,
+      "model_count": 38,
       "currencies": [
         "USD"
       ],
@@ -321,7 +321,7 @@
       ],
       "website": "https://www.moonshot.cn",
       "api_docs": "https://platform.moonshot.cn/docs/pricing/chat",
-      "model_count": 32,
+      "model_count": 31,
       "currencies": [
         "CNY",
         "USD"
@@ -427,53 +427,6 @@
       "source": "manual"
     },
     {
-      "id": "baidu",
-      "name": "百度",
-      "aliases": [
-        "baidu",
-        "baidu-ai",
-        "baidu-wenxin",
-        "ernie",
-        "qianfan",
-        "qianfan-ai",
-        "wenxin",
-        "千帆",
-        "文心",
-        "百度"
-      ],
-      "website": "https://cloud.baidu.com",
-      "api_docs": "https://cloud.baidu.com/doc/qianfan/index.html",
-      "model_count": 13,
-      "currencies": [
-        "USD"
-      ],
-      "region": "cn",
-      "cn": true,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
-      "id": "ai21",
-      "name": "AI21 Labs",
-      "aliases": [
-        "ai21",
-        "ai21labs",
-        "jamba"
-      ],
-      "website": "https://www.ai21.com",
-      "api_docs": "https://docs.ai21.com/",
-      "model_count": 12,
-      "currencies": [
-        "USD"
-      ],
-      "region": "global",
-      "cn": false,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
       "id": "microsoft",
       "name": "Microsoft",
       "aliases": [
@@ -518,6 +471,33 @@
       "source": "manual"
     },
     {
+      "id": "baidu",
+      "name": "百度",
+      "aliases": [
+        "baidu",
+        "baidu-ai",
+        "baidu-wenxin",
+        "ernie",
+        "qianfan",
+        "qianfan-ai",
+        "wenxin",
+        "千帆",
+        "文心",
+        "百度"
+      ],
+      "website": "https://cloud.baidu.com",
+      "api_docs": "https://cloud.baidu.com/doc/qianfan/index.html",
+      "model_count": 11,
+      "currencies": [
+        "USD"
+      ],
+      "region": "cn",
+      "cn": true,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
       "id": "xiaomi",
       "name": "小米",
       "aliases": [
@@ -543,6 +523,24 @@
       "source": "manual"
     },
     {
+      "id": "ai21",
+      "name": "AI21 Labs",
+      "aliases": [
+        "ai21",
+        "ai21labs",
+        "jamba"
+      ],
+      "website": "https://www.ai21.com",
+      "api_docs": "https://docs.ai21.com/",
+      "model_count": 10,
+      "currencies": [],
+      "region": "global",
+      "cn": false,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
       "id": "stepfun",
       "name": "阶跃星辰",
       "aliases": [
@@ -556,7 +554,7 @@
       ],
       "website": "https://www.stepfun.com",
       "api_docs": "https://platform.stepfun.com/docs",
-      "model_count": 7,
+      "model_count": 6,
       "currencies": [
         "CNY",
         "USD"
