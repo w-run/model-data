@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-01T10:26:12.945801+00:00",
+  "generated_at": "2026-12-02T10:12:42.642573+00:00",
   "count": 30,
   "vendors": [
     {
@@ -51,7 +51,7 @@
       ],
       "website": "https://openai.com",
       "api_docs": "https://developers.openai.com/api/docs/models",
-      "model_count": 202,
+      "model_count": 203,
       "currencies": [
         "USD"
       ],
@@ -165,7 +165,7 @@
       ],
       "website": "https://www.deepseek.com",
       "api_docs": "https://api-docs.deepseek.com/quick_start/pricing",
-      "model_count": 64,
+      "model_count": 63,
       "currencies": [
         "CNY",
         "USD"
@@ -195,7 +195,7 @@
       ],
       "website": "https://www.zhipuai.cn",
       "api_docs": "https://docs.bigmodel.cn/cn/guide/models/overview",
-      "model_count": 55,
+      "model_count": 56,
       "currencies": [
         "CNY",
         "USD"
@@ -239,7 +239,7 @@
       ],
       "website": "https://www.nvidia.com",
       "api_docs": "https://docs.api.nvidia.com/nim/docs/introduction",
-      "model_count": 44,
+      "model_count": 45,
       "currencies": [
         "USD"
       ],
@@ -388,7 +388,7 @@
       ],
       "website": "https://www.inclusionai.com",
       "api_docs": "https://www.inclusionai.com/",
-      "model_count": 24,
+      "model_count": 25,
       "currencies": [
         "CNY",
         "USD"
@@ -427,27 +427,6 @@
       "source": "manual"
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "aliases": [
-        "azure",
-        "azure-cognitive-services",
-        "microsoft",
-        "phi"
-      ],
-      "website": "https://azure.microsoft.com",
-      "api_docs": "https://learn.microsoft.com/azure/ai-foundry/",
-      "model_count": 12,
-      "currencies": [
-        "USD"
-      ],
-      "region": "global",
-      "cn": false,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
       "id": "amazon",
       "name": "Amazon",
       "aliases": [
@@ -460,7 +439,28 @@
       ],
       "website": "https://aws.amazon.com",
       "api_docs": "https://docs.aws.amazon.com/bedrock/",
-      "model_count": 11,
+      "model_count": 13,
+      "currencies": [
+        "USD"
+      ],
+      "region": "global",
+      "cn": false,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "aliases": [
+        "azure",
+        "azure-cognitive-services",
+        "microsoft",
+        "phi"
+      ],
+      "website": "https://azure.microsoft.com",
+      "api_docs": "https://learn.microsoft.com/azure/ai-foundry/",
+      "model_count": 13,
       "currencies": [
         "USD"
       ],
