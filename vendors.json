@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-10T07:22:59.976362+00:00",
+  "generated_at": "2026-12-11T01:09:05.753686+00:00",
   "count": 30,
   "vendors": [
     {
@@ -26,7 +26,7 @@
       ],
       "website": "https://www.aliyun.com",
       "api_docs": "https://help.aliyun.com/zh/model-studio/model-pricing",
-      "model_count": 289,
+      "model_count": 290,
       "currencies": [
         "CNY",
         "USD"
@@ -195,7 +195,7 @@
       ],
       "website": "https://www.zhipuai.cn",
       "api_docs": "https://docs.bigmodel.cn/cn/guide/models/overview",
-      "model_count": 59,
+      "model_count": 60,
       "currencies": [
         "CNY",
         "USD"
@@ -321,7 +321,7 @@
       ],
       "website": "https://www.moonshot.cn",
       "api_docs": "https://platform.moonshot.cn/docs/pricing/chat",
-      "model_count": 31,
+      "model_count": 32,
       "currencies": [
         "CNY",
         "USD"
@@ -400,33 +400,6 @@
       "source": "manual"
     },
     {
-      "id": "tencent",
-      "name": "腾讯",
-      "aliases": [
-        "hunyuan",
-        "tencent",
-        "tencent-ai",
-        "tencent-cloud",
-        "tencent-coding-plan",
-        "tencent-token-plan",
-        "tencent-tokenhub",
-        "tencentarc",
-        "混元",
-        "腾讯"
-      ],
-      "website": "https://cloud.tencent.com",
-      "api_docs": "https://cloud.tencent.com/document/product/1729",
-      "model_count": 15,
-      "currencies": [
-        "USD"
-      ],
-      "region": "cn",
-      "cn": true,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
       "id": "microsoft",
       "name": "Microsoft",
       "aliases": [
@@ -443,6 +416,33 @@
       ],
       "region": "global",
       "cn": false,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
+      "id": "tencent",
+      "name": "腾讯",
+      "aliases": [
+        "hunyuan",
+        "tencent",
+        "tencent-ai",
+        "tencent-cloud",
+        "tencent-coding-plan",
+        "tencent-token-plan",
+        "tencent-tokenhub",
+        "tencentarc",
+        "混元",
+        "腾讯"
+      ],
+      "website": "https://cloud.tencent.com",
+      "api_docs": "https://cloud.tencent.com/document/product/1729",
+      "model_count": 13,
+      "currencies": [
+        "USD"
+      ],
+      "region": "cn",
+      "cn": true,
       "own": false,
       "aggregator": false,
       "source": "manual"
