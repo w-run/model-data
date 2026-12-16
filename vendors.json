@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-16T01:56:35.072744+00:00",
+  "generated_at": "2026-12-16T13:15:52.685087+00:00",
   "count": 30,
   "vendors": [
     {
@@ -165,7 +165,7 @@
       ],
       "website": "https://www.deepseek.com",
       "api_docs": "https://api-docs.deepseek.com/quick_start/pricing",
-      "model_count": 64,
+      "model_count": 63,
       "currencies": [
         "CNY",
         "USD"
@@ -207,6 +207,27 @@
       "source": "manual"
     },
     {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "aliases": [
+        "nemotron",
+        "nvidia",
+        "nvidia-ai",
+        "nvidia-nim"
+      ],
+      "website": "https://www.nvidia.com",
+      "api_docs": "https://docs.api.nvidia.com/nim/docs/introduction",
+      "model_count": 46,
+      "currencies": [
+        "USD"
+      ],
+      "region": "global",
+      "cn": false,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
       "id": "anthropic",
       "name": "Anthropic",
       "aliases": [
@@ -218,27 +239,6 @@
       ],
       "website": "https://www.anthropic.com",
       "api_docs": "https://platform.claude.com/docs/en/models/overview",
-      "model_count": 45,
-      "currencies": [
-        "USD"
-      ],
-      "region": "global",
-      "cn": false,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
-      "id": "nvidia",
-      "name": "NVIDIA",
-      "aliases": [
-        "nemotron",
-        "nvidia",
-        "nvidia-ai",
-        "nvidia-nim"
-      ],
-      "website": "https://www.nvidia.com",
-      "api_docs": "https://docs.api.nvidia.com/nim/docs/introduction",
       "model_count": 45,
       "currencies": [
         "USD"
@@ -333,6 +333,29 @@
       "source": "manual"
     },
     {
+      "id": "inclusionai",
+      "name": "蚂蚁 InclusionAI",
+      "aliases": [
+        "inclusion-ai",
+        "inclusionai",
+        "ling",
+        "ring",
+        "蚂蚁"
+      ],
+      "website": "https://www.inclusionai.com",
+      "api_docs": "https://www.inclusionai.com/",
+      "model_count": 28,
+      "currencies": [
+        "CNY",
+        "USD"
+      ],
+      "region": "cn",
+      "cn": true,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
       "id": "perplexity",
       "name": "Perplexity",
       "aliases": [
@@ -372,29 +395,6 @@
       ],
       "region": "global",
       "cn": false,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
-      "id": "inclusionai",
-      "name": "蚂蚁 InclusionAI",
-      "aliases": [
-        "inclusion-ai",
-        "inclusionai",
-        "ling",
-        "ring",
-        "蚂蚁"
-      ],
-      "website": "https://www.inclusionai.com",
-      "api_docs": "https://www.inclusionai.com/",
-      "model_count": 27,
-      "currencies": [
-        "CNY",
-        "USD"
-      ],
-      "region": "cn",
-      "cn": true,
       "own": false,
       "aggregator": false,
       "source": "manual"
