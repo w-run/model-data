@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-17T04:47:02.354002+00:00",
+  "generated_at": "2026-12-17T12:27:16.781239+00:00",
   "count": 1446,
   "models": [
     {
@@ -1773,11 +1773,11 @@
           {
             "over": 100000,
             "type": "context",
-            "input": 0.5,
-            "output": 2.5,
+            "input": 0.6,
+            "output": 3.0,
             "currency": "USD",
-            "cache_read": 0.05,
-            "cache_write": 0.625
+            "cache_read": 0.06,
+            "cache_write": 0.75
           },
           {
             "over": 100001,
@@ -3285,11 +3285,11 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 6.6,
-            "output": 24.75,
+            "input": 6.0,
+            "output": 22.5,
             "currency": "USD",
             "cache_read": 0.6,
-            "cache_write": 8.25
+            "cache_write": 7.5
           },
           {
             "over": 200001,
@@ -3387,7 +3387,9 @@
             "type": "context",
             "input": 6.0,
             "output": 22.5,
-            "currency": "USD"
+            "currency": "USD",
+            "cache_read": 0.6,
+            "cache_write": 7.5
           }
         ],
         "multipliers": [
@@ -4678,7 +4680,6 @@
       "description": "Cohere retrieval model for long-context chat and enterprise RAG workflows",
       "release_date": "2024-08-30",
       "sources": [
-        "hf",
         "litellm",
         "models.dev",
         "models.dev-api",
@@ -4686,20 +4687,20 @@
       ],
       "confidence": {
         "context": {
-          "level": "verified",
-          "confidence": 0.99,
+          "level": "low",
+          "confidence": 0.4016,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 3
+          "n_sources": 2
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4128,
+          "confidence": 0.4016,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 3
+          "n_sources": 2
         },
-        "overall": 0.4128,
+        "overall": 0.4016,
         "level": "low"
       }
     },
@@ -6258,13 +6259,13 @@
       },
       "price": {
         "unit": "USD/Mtok",
-        "input": 0.66,
-        "output": 1.98,
-        "cache_read": 0.022
+        "input": 1.32,
+        "output": 3.96,
+        "cache_read": 0.044
       },
       "billing": {
         "cache": {
-          "read": 0.022,
+          "read": 0.044,
           "read_currency": "USD"
         }
       },
@@ -7917,7 +7918,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.4839,
+          "agreement": 0.4666,
           "n_sources": 17
         },
         "overall": 1.0,
@@ -8435,9 +8436,9 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5348,
+          "confidence": 0.5304,
           "source": "consensus",
-          "agreement": 0.7959,
+          "agreement": 0.7893,
           "n_sources": 32
         },
         "max_output": {
@@ -9439,7 +9440,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.828,
+          "agreement": 0.8317,
           "n_sources": 39
         },
         "max_output": {
@@ -10909,9 +10910,9 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5236,
+          "confidence": 0.5154,
           "source": "consensus",
-          "agreement": 0.8889,
+          "agreement": 0.875,
           "n_sources": 4
         },
         "max_output": {
@@ -10919,7 +10920,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.5236,
+        "overall": 0.5154,
         "level": "medium"
       },
       "exact": {
@@ -11624,8 +11625,10 @@
       "max_output": null,
       "modalities": {
         "input": [
+          "audio",
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -12531,9 +12534,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 0.07,
-            "output": 0.43,
-            "currency": "USD"
+            "input": 0.5,
+            "output": 3.0,
+            "currency": "USD",
+            "cache_read": 0.05
           }
         ],
         "multipliers": [
@@ -12867,8 +12871,10 @@
       "max_output": 64000,
       "modalities": {
         "input": [
+          "audio",
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -12897,7 +12903,8 @@
             "type": "context",
             "input": 4.0,
             "output": 18.0,
-            "currency": "USD"
+            "currency": "USD",
+            "cache_read": 0.4
           }
         ]
       },
@@ -12940,7 +12947,9 @@
       "modalities": {
         "input": [
           "image",
-          "text"
+          "pdf",
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -13498,11 +13507,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 5.0,
-            "output": 22.5,
+            "input": 4.24,
+            "output": 19.08,
             "currency": "USD",
-            "cache_read": 0.5,
-            "cache_write": 0.5
+            "cache_read": 0.424
           },
           {
             "over": 200001,
@@ -15681,7 +15689,7 @@
     {
       "id": "gemini-live-1",
       "vendor": "google",
-      "name": "gemini-live-1",
+      "name": "Gemini Live 1",
       "aliases": [
         "gemini-live-1"
       ],
@@ -15701,12 +15709,24 @@
         "reasoning": true,
         "vision": true
       },
-      "price": null,
+      "price": {
+        "unit": "USD/Mtok",
+        "input": 0.75,
+        "output": 4.5,
+        "cache_read": 0.0375
+      },
+      "billing": {
+        "cache": {
+          "read": 0.0375,
+          "read_currency": "USD"
+        }
+      },
       "kind": "chat",
-      "description": null,
-      "release_date": null,
+      "description": "Realtime voice model for low-latency spoken conversations",
+      "release_date": "2026-12-16",
       "sources": [
-        "litellm"
+        "litellm",
+        "models.dev"
       ],
       "confidence": {
         "context": {
@@ -15838,7 +15858,7 @@
     {
       "id": "gemini-live-duplex-1",
       "vendor": "google",
-      "name": "gemini-live-duplex-1",
+      "name": "Gemini Live Duplex 1",
       "aliases": [
         "gemini-live-duplex-1"
       ],
@@ -15858,12 +15878,24 @@
         "reasoning": true,
         "vision": true
       },
-      "price": null,
+      "price": {
+        "unit": "USD/Mtok",
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
+      },
+      "billing": {
+        "cache": {
+          "read": 0.075,
+          "read_currency": "USD"
+        }
+      },
       "kind": "chat",
-      "description": null,
-      "release_date": null,
+      "description": "Realtime voice model for low-latency spoken conversations",
+      "release_date": "2026-12-16",
       "sources": [
-        "litellm"
+        "litellm",
+        "models.dev"
       ],
       "confidence": {
         "context": {
@@ -19081,8 +19113,8 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7412,
-          "n_sources": 26
+          "agreement": 0.7514,
+          "n_sources": 25
         },
         "max_output": {
           "level": "verified",
@@ -21073,11 +21105,9 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.59758,
-            "output": 1.79274,
-            "currency": "USD",
-            "cache_read": 0.11952,
-            "cache_write": 0.0
+            "input": 0.548,
+            "output": 1.644,
+            "currency": "USD"
           }
         ]
       },
@@ -21154,11 +21184,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.29879,
-            "output": 0.89637,
+            "input": 0.274,
+            "output": 0.822,
             "currency": "USD",
-            "cache_read": 0.05976,
-            "cache_write": 0.0
+            "cache_read": 0.0548
           }
         ],
         "multipliers": [
@@ -21562,9 +21591,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.5714,
-            "output": 2.29,
-            "currency": "USD"
+            "input": 0.5823,
+            "output": 2.3291,
+            "currency": "USD",
+            "cache_read": 0.1165
           }
         ]
       },
@@ -21637,11 +21667,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.17927,
-            "output": 1.19516,
+            "input": 0.1747,
+            "output": 1.1645,
             "currency": "USD",
-            "cache_read": 0.03585,
-            "cache_write": 0.0
+            "cache_read": 0.0349
           }
         ]
       },
@@ -22006,11 +22035,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.59758,
-            "output": 2.39032,
+            "input": 0.547946,
+            "output": 2.191784,
             "currency": "USD",
-            "cache_read": 0.11952,
-            "cache_write": 0.0
+            "cache_read": 0.109589
           }
         ],
         "multipliers": [
@@ -22743,11 +22771,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.89637,
-            "output": 3.28669,
+            "input": 0.87,
+            "output": 3.18,
             "currency": "USD",
-            "cache_read": 0.22409,
-            "cache_write": 0.0
+            "cache_read": 0.22
           }
         ],
         "multipliers": [
@@ -22852,11 +22879,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 1.19516,
-            "output": 4.18306,
+            "input": 1.1709,
+            "output": 4.098,
             "currency": "USD",
-            "cache_read": 0.29879,
-            "cache_write": 0.0
+            "cache_read": 0.2927
           }
         ],
         "multipliers": [
@@ -24091,11 +24117,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 1.04577,
-            "output": 3.88427,
+            "input": 0.986,
+            "output": 3.662004,
             "currency": "USD",
-            "cache_read": 0.26891,
-            "cache_write": 0.0
+            "cache_read": 0.253402
           }
         ]
       },
@@ -28847,10 +28872,10 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 5.0,
-            "output": 22.5,
+            "input": 6.0,
+            "output": 27.0,
             "currency": "USD",
-            "cache_read": 0.5
+            "cache_read": 0.6
           }
         ],
         "multipliers": [
@@ -29461,7 +29486,8 @@
             "type": "context",
             "input": 60.0,
             "output": 270.0,
-            "currency": "USD"
+            "currency": "USD",
+            "cache_read": 3.0
           }
         ]
       },
@@ -29585,10 +29611,10 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 10.0,
-            "output": 45.0,
+            "input": 12.0,
+            "output": 54.0,
             "currency": "USD",
-            "cache_read": 1.0
+            "cache_read": 1.2
           }
         ],
         "multipliers": [
@@ -29969,7 +29995,8 @@
             "type": "context",
             "input": 60.0,
             "output": 270.0,
-            "currency": "USD"
+            "currency": "USD",
+            "cache_read": 3.0
           }
         ],
         "multipliers": [
@@ -30238,11 +30265,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 0.4,
-            "output": 1.8,
+            "input": 0.424,
+            "output": 1.908,
             "currency": "USD",
-            "cache_read": 0.04,
-            "cache_write": 0.5
+            "cache_read": 0.0424,
+            "cache_write": 0.53
           }
         ],
         "multipliers": [
@@ -30451,11 +30478,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 10.0,
-            "output": 45.0,
+            "input": 8.48,
+            "output": 31.8,
             "currency": "USD",
-            "cache_read": 1.0,
-            "cache_write": 12.5
+            "cache_read": 0.848,
+            "cache_write": 10.6
           }
         ],
         "multipliers": [
@@ -30723,11 +30750,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 4.0,
-            "output": 18.0,
+            "input": 4.8,
+            "output": 21.6,
             "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 5.0
+            "cache_read": 0.48,
+            "cache_write": 6.0
           }
         ],
         "multipliers": [
@@ -30936,11 +30963,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 20.0,
-            "output": 75.0,
+            "input": 21.2,
+            "output": 79.5,
             "currency": "USD",
-            "cache_read": 2.0,
-            "cache_write": 25.0
+            "cache_read": 2.12,
+            "cache_write": 26.5
           },
           {
             "over": 272001,
@@ -31364,11 +31391,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 0.2,
-            "output": 0.75,
+            "input": 0.24,
+            "output": 0.9,
             "currency": "USD",
-            "cache_read": 0.02,
-            "cache_write": 0.25
+            "cache_read": 0.024,
+            "cache_write": 0.3
           },
           {
             "over": 272001,
@@ -32012,20 +32039,20 @@
           {
             "over": 272000,
             "type": "context",
+            "input": 4.24,
+            "output": 15.9,
+            "currency": "USD",
+            "cache_read": 0.212,
+            "cache_write": 5.3
+          },
+          {
+            "over": 272001,
+            "type": "context",
             "input": 4.0,
             "output": 15.0,
             "currency": "USD",
             "cache_read": 0.2,
             "cache_write": 5.0
-          },
-          {
-            "over": 272001,
-            "type": "context",
-            "input": 8.0,
-            "output": 30.0,
-            "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 10.0
           }
         ],
         "multipliers": [
@@ -32319,11 +32346,11 @@
           {
             "over": 272001,
             "type": "context",
-            "input": 4.0,
-            "output": 15.0,
+            "input": 2.0,
+            "output": 7.5,
             "currency": "USD",
-            "cache_read": 0.2,
-            "cache_write": 5.0
+            "cache_read": 0.1,
+            "cache_write": 2.5
           }
         ],
         "multipliers": [
@@ -32561,11 +32588,11 @@
           {
             "over": 272001,
             "type": "context",
-            "input": 16.0,
-            "output": 60.0,
+            "input": 32.0,
+            "output": 120.0,
             "currency": "USD",
-            "cache_read": 0.8,
-            "cache_write": 20.0
+            "cache_read": 1.6,
+            "cache_write": 40.0
           }
         ],
         "multipliers": [
@@ -32853,11 +32880,11 @@
           {
             "over": 272001,
             "type": "context",
-            "input": 8.0,
-            "output": 30.0,
+            "input": 4.0,
+            "output": 15.0,
             "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 10.0
+            "cache_read": 0.2,
+            "cache_write": 5.0
           }
         ],
         "multipliers": [
@@ -37213,10 +37240,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 2.83,
-            "output": 5.67,
+            "input": 2.5,
+            "output": 5.0,
             "currency": "USD",
-            "cache_read": 0.45
+            "cache_read": 0.4
           }
         ]
       },
@@ -38941,10 +38968,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 2.83,
-            "output": 5.67,
+            "input": 2.5,
+            "output": 5.0,
             "currency": "USD",
-            "cache_read": 0.45
+            "cache_read": 0.4
           },
           {
             "over": 200001,
@@ -39093,10 +39120,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 4.53,
-            "output": 13.6,
+            "input": 4.0,
+            "output": 12.0,
             "currency": "USD",
-            "cache_read": 0.68
+            "cache_read": 0.6
           },
           {
             "over": 200001,
@@ -39225,10 +39252,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 4.53,
-            "output": 13.6,
+            "input": 4.0,
+            "output": 12.0,
             "currency": "USD",
-            "cache_read": 1.13
+            "cache_read": 1.0
           },
           {
             "over": 200001,
@@ -39409,10 +39436,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 4.53,
-            "output": 13.6,
+            "input": 4.0,
+            "output": 12.0,
             "currency": "USD",
-            "cache_read": 1.13
+            "cache_read": 1.0
           },
           {
             "over": 200001,
@@ -39619,7 +39646,8 @@
             "input": 2.0,
             "output": 4.0,
             "currency": "USD",
-            "cache_read": 0.4
+            "cache_read": 0.4,
+            "cache_write": 2.0
           }
         ]
       },
@@ -40001,17 +40029,13 @@
       "max_output": null,
       "modalities": {
         "input": [
-          "audio",
-          "image",
           "text"
         ],
         "output": [
           "text"
         ]
       },
-      "capabilities": {
-        "vision": true
-      },
+      "capabilities": {},
       "price": null,
       "kind": "chat",
       "description": null,
@@ -40046,16 +40070,13 @@
       "max_output": null,
       "modalities": {
         "input": [
-          "image",
           "text"
         ],
         "output": [
           "text"
         ]
       },
-      "capabilities": {
-        "vision": true
-      },
+      "capabilities": {},
       "price": null,
       "kind": "chat",
       "description": null,
@@ -43096,10 +43117,10 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4465,
+          "confidence": 0.4317,
           "source": "consensus",
-          "agreement": 0.7104,
-          "n_sources": 22
+          "agreement": 0.6851,
+          "n_sources": 23
         },
         "max_output": {
           "level": "low",
@@ -51333,7 +51354,6 @@
       "modalities": {
         "input": [
           "image",
-          "pdf",
           "text"
         ],
         "output": [
@@ -54293,18 +54313,18 @@
           {
             "over": 512000,
             "type": "context",
-            "input": 0.6,
-            "output": 2.4,
+            "input": 0.6275,
+            "output": 2.5098,
             "currency": "USD",
-            "cache_read": 0.12
+            "cache_read": 0.1255
           },
           {
             "over": 524288,
             "type": "context",
-            "input": 0.6,
-            "output": 2.4,
+            "input": 1.2,
+            "output": 4.8,
             "currency": "USD",
-            "cache_read": 0.12
+            "cache_read": 0.24
           }
         ],
         "multipliers": [
@@ -54579,7 +54599,7 @@
         "minimax-m4",
         "minimax-m4-highspeed"
       ],
-      "context": 1000000,
+      "context": 1024000,
       "max_output": 256000,
       "modalities": {
         "input": [
@@ -54631,18 +54651,22 @@
           "level": "verified",
           "confidence": 0.963,
           "source": "consensus",
-          "agreement": 0.5274,
-          "n_sources": 8
+          "agreement": 0.5514,
+          "n_sources": 9
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.391,
+          "confidence": 0.3939,
           "source": "consensus",
           "agreement": 0.6667,
-          "n_sources": 8
+          "n_sources": 9
         },
-        "overall": 0.391,
+        "overall": 0.3939,
         "level": "low"
+      },
+      "exact": {
+        "context": 1048576,
+        "max_output": 262144
       }
     },
     {
@@ -59185,8 +59209,8 @@
       "capabilities": {},
       "price": null,
       "kind": "chat",
-      "description": "Image model for prompt-driven generation, editing, and visual design workflows",
-      "release_date": "2026-12-16",
+      "description": null,
+      "release_date": null,
       "sources": [
         "models.dev"
       ],
@@ -59694,7 +59718,7 @@
     {
       "id": "muse-video-2.0",
       "vendor": "meta",
-      "name": "muse-video-2.0",
+      "name": "Muse Video 2.0",
       "aliases": [
         "muse-video-2.0"
       ],
@@ -62061,17 +62085,17 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3749,
+          "confidence": 0.4335,
           "source": "consensus",
-          "agreement": 0.6667,
-          "n_sources": 2
+          "agreement": 0.75,
+          "n_sources": 3
         },
         "max_output": {
           "level": "unknown",
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.3749,
+        "overall": 0.4335,
         "level": "low"
       },
       "exact": {
@@ -65343,8 +65367,7 @@
             "input": 0.087,
             "output": 0.861,
             "currency": "USD",
-            "cache_read": 0.0174,
-            "cache_write": 0.10875
+            "cache_read": 0.005
           },
           {
             "over": 256000,
@@ -66624,8 +66647,7 @@
             "input": 0.345,
             "output": 2.868,
             "currency": "USD",
-            "cache_read": 0.069,
-            "cache_write": 0.43125
+            "cache_read": 0.069
           },
           {
             "over": 256000,
@@ -72421,15 +72443,15 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 1.43,
-            "output": 5.72,
+            "input": 0.574,
+            "output": 2.294,
             "currency": "USD"
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 2.15,
-            "output": 8.58,
+            "input": 1.004,
+            "output": 4.014,
             "currency": "USD"
           }
         ]
@@ -74079,20 +74101,16 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.3,
-            "output": 2.4,
-            "currency": "USD",
-            "cache_read": 0.06,
-            "cache_write": 0.375
+            "input": 0.2054,
+            "output": 2.054,
+            "currency": "USD"
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 0.6,
-            "output": 4.8,
-            "currency": "USD",
-            "cache_read": 0.12,
-            "cache_write": 0.75
+            "input": 0.411,
+            "output": 4.11,
+            "currency": "USD"
           }
         ]
       },
@@ -74408,8 +74426,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.2818,
-            "output": 2.2544,
+            "input": 0.287,
+            "output": 2.294,
             "currency": "USD"
           }
         ]
@@ -74543,8 +74561,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.2536,
-            "output": 2.0288,
+            "input": 0.258,
+            "output": 2.064,
             "currency": "USD"
           }
         ],
@@ -74614,7 +74632,9 @@
       "max_output": 8000,
       "modalities": {
         "input": [
-          "text"
+          "image",
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -74623,7 +74643,8 @@
       "capabilities": {
         "tool_call": true,
         "structured_output": true,
-        "open_weights": true
+        "open_weights": true,
+        "vision": true
       },
       "price": {
         "unit": "USD/Mtok",
@@ -74706,8 +74727,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.23,
-            "output": 1.83,
+            "input": 0.229,
+            "output": 1.835,
             "currency": "USD"
           }
         ],
@@ -74812,8 +74833,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.434783,
-            "output": 2.608696,
+            "input": 0.43,
+            "output": 2.58,
             "currency": "USD"
           }
         ],
@@ -75016,13 +75037,13 @@
       },
       "price": {
         "unit": "USD/Mtok",
-        "input": 0.085,
-        "output": 0.125,
-        "cache_read": 0.0765
+        "input": 0.071,
+        "output": 0.105,
+        "cache_read": 0.064
       },
       "billing": {
         "cache": {
-          "read": 0.0765,
+          "read": 0.064,
           "read_currency": "USD",
           "write": 0.1875,
           "write_currency": "USD"
@@ -75834,17 +75855,18 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.29,
-            "output": 1.72,
-            "currency": "USD"
+            "input": 0.274,
+            "output": 1.644,
+            "currency": "USD",
+            "cache_read": 0.0274,
+            "cache_write": 0.3425
           },
           {
             "over": 256000,
             "type": "context",
             "input": 0.5,
             "output": 3.0,
-            "currency": "USD",
-            "cache_write": 0.625
+            "currency": "USD"
           },
           {
             "over": 256001,
@@ -76399,9 +76421,7 @@
             "type": "context",
             "input": 1.0,
             "output": 4.0,
-            "currency": "USD",
-            "cache_read": 0.1,
-            "cache_write": 1.25
+            "currency": "USD"
           },
           {
             "over": 262144,
@@ -76763,8 +76783,7 @@
             "input": 0.1,
             "output": 0.4,
             "currency": "USD",
-            "cache_read": 0.02,
-            "cache_write": 0.125
+            "cache_read": 0.02
           },
           {
             "over": 256000,
@@ -76772,8 +76791,7 @@
             "input": 0.2,
             "output": 0.8,
             "currency": "USD",
-            "cache_read": 0.04,
-            "cache_write": 0.25
+            "cache_read": 0.04
           }
         ]
       },
@@ -77210,7 +77228,7 @@
             "input": 1.2,
             "output": 4.8,
             "currency": "USD",
-            "cache_read": 0.12,
+            "cache_read": 0.24,
             "cache_write": 1.5
           },
           {
@@ -78272,7 +78290,7 @@
     {
       "id": "qwen3.8-flash-next",
       "vendor": "alibaba",
-      "name": "Qwen: Qwen3.8 Flash Next",
+      "name": "Qwen3.8 Flash Next (EU)",
       "aliases": [
         "qwen3.8-flash-next"
       ],
@@ -78310,30 +78328,29 @@
         }
       },
       "kind": "chat",
-      "description": "Qwen3.8-Flash-Next is the open-weight multimodal reasoning model from Alibaba's Qwen team that the hosted Qwen3.8 Flash is built on. It accepts text, image, and video input and has a native...",
+      "description": null,
       "release_date": "2026-08-27",
       "sources": [
         "models.dev",
-        "models.dev-api",
-        "openrouter"
+        "models.dev-api"
       ],
       "confidence": {
         "context": {
-          "level": "low",
-          "confidence": 0.4375,
+          "level": "medium",
+          "confidence": 0.5952,
           "source": "consensus",
-          "agreement": 0.7001,
-          "n_sources": 2
+          "agreement": 1.0,
+          "n_sources": 1
         },
         "max_output": {
-          "level": "low",
-          "confidence": 0.4375,
+          "level": "medium",
+          "confidence": 0.5952,
           "source": "consensus",
-          "agreement": 0.7001,
-          "n_sources": 2
+          "agreement": 1.0,
+          "n_sources": 1
         },
-        "overall": 0.4375,
-        "level": "low"
+        "overall": 0.5952,
+        "level": "medium"
       },
       "exact": {
         "max_output": 32768
@@ -78938,17 +78955,17 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.4626,
+          "agreement": 0.4498,
           "n_sources": 16
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1701,
+          "confidence": 0.1626,
           "source": "consensus",
-          "agreement": 0.2911,
+          "agreement": 0.2667,
           "n_sources": 15
         },
-        "overall": 0.1701,
+        "overall": 0.1626,
         "level": "low"
       }
     },
@@ -79449,7 +79466,8 @@
       "modalities": {
         "input": [
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -79478,16 +79496,18 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.1715,
-            "output": 2.286,
-            "currency": "USD"
+            "input": 0.17,
+            "output": 2.27,
+            "currency": "USD",
+            "cache_read": 0.023
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 0.343,
-            "output": 3.43,
-            "currency": "USD"
+            "input": 0.34,
+            "output": 3.41,
+            "currency": "USD",
+            "cache_read": 0.023
           }
         ]
       },
@@ -79557,18 +79577,18 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.695652,
-            "output": 3.478261,
+            "input": 0.72328,
+            "output": 3.6164,
             "currency": "USD",
-            "cache_read": 0.13913
+            "cache_read": 0.144656
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 1.391304,
-            "output": 6.956522,
+            "input": 1.4466,
+            "output": 7.233,
             "currency": "USD",
-            "cache_read": 0.278261
+            "cache_read": 0.28932
           }
         ]
       },
@@ -79708,10 +79728,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.130435,
-            "output": 0.782609,
+            "input": 0.135616,
+            "output": 0.813696,
             "currency": "USD",
-            "cache_read": 0.026087
+            "cache_read": 0.027123
           },
           {
             "over": 32768,
@@ -79724,10 +79744,10 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.26087,
-            "output": 1.565217,
+            "input": 0.271232,
+            "output": 1.627392,
             "currency": "USD",
-            "cache_read": 0.052174
+            "cache_read": 0.054246
           },
           {
             "over": 131072,
@@ -79815,10 +79835,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.057971,
-            "output": 0.57971,
+            "input": 0.060274,
+            "output": 0.60274,
             "currency": "USD",
-            "cache_read": 0.011594
+            "cache_read": 0.012055
           },
           {
             "over": 32768,
@@ -79831,10 +79851,10 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.115942,
-            "output": 1.15942,
+            "input": 0.120548,
+            "output": 1.20548,
             "currency": "USD",
-            "cache_read": 0.023188
+            "cache_read": 0.02411
           },
           {
             "over": 131072,
@@ -79921,10 +79941,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.695652,
-            "output": 3.478261,
+            "input": 0.7436,
+            "output": 3.718,
             "currency": "USD",
-            "cache_read": 0.13913
+            "cache_read": 0.14872
           },
           {
             "over": 32768,
@@ -79937,10 +79957,10 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 1.391304,
-            "output": 6.956522,
+            "input": 1.4872,
+            "output": 7.436,
             "currency": "USD",
-            "cache_read": 0.278261
+            "cache_read": 0.29744
           },
           {
             "over": 131072,
