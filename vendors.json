@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-18T12:02:05.543628+00:00",
+  "generated_at": "2026-12-18T18:39:43.958367+00:00",
   "count": 30,
   "vendors": [
     {
@@ -51,7 +51,7 @@
       ],
       "website": "https://openai.com",
       "api_docs": "https://developers.openai.com/api/docs/models",
-      "model_count": 206,
+      "model_count": 207,
       "currencies": [
         "USD"
       ],
@@ -75,7 +75,7 @@
       ],
       "website": "https://ai.google",
       "api_docs": "https://ai.google.dev/gemini-api/docs/models",
-      "model_count": 162,
+      "model_count": 165,
       "currencies": [
         "USD"
       ],
@@ -120,7 +120,7 @@
       ],
       "website": "https://mistral.ai",
       "api_docs": "https://docs.mistral.ai/models",
-      "model_count": 89,
+      "model_count": 91,
       "currencies": [
         "USD"
       ],
@@ -165,7 +165,7 @@
       ],
       "website": "https://www.deepseek.com",
       "api_docs": "https://api-docs.deepseek.com/quick_start/pricing",
-      "model_count": 63,
+      "model_count": 64,
       "currencies": [
         "CNY",
         "USD"
@@ -268,7 +268,7 @@
       ],
       "website": "https://www.volcengine.com",
       "api_docs": "https://www.volcengine.com/docs/82379/1263482",
-      "model_count": 38,
+      "model_count": 39,
       "currencies": [
         "USD"
       ],
@@ -541,28 +541,6 @@
       "source": "manual"
     },
     {
-      "id": "sensenova",
-      "name": "商汤日日新",
-      "aliases": [
-        "nova",
-        "sensenova",
-        "sensetime",
-        "商汤",
-        "日日新"
-      ],
-      "website": "https://www.sensenova.cn",
-      "api_docs": "https://platform.sensenova.cn/doc",
-      "model_count": 6,
-      "currencies": [
-        "USD"
-      ],
-      "region": "cn",
-      "cn": true,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
       "id": "stepfun",
       "name": "阶跃星辰",
       "aliases": [
@@ -576,9 +554,31 @@
       ],
       "website": "https://www.stepfun.com",
       "api_docs": "https://platform.stepfun.com/docs",
-      "model_count": 6,
+      "model_count": 7,
       "currencies": [
         "CNY",
+        "USD"
+      ],
+      "region": "cn",
+      "cn": true,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
+      "id": "sensenova",
+      "name": "商汤日日新",
+      "aliases": [
+        "nova",
+        "sensenova",
+        "sensetime",
+        "商汤",
+        "日日新"
+      ],
+      "website": "https://www.sensenova.cn",
+      "api_docs": "https://platform.sensenova.cn/doc",
+      "model_count": 6,
+      "currencies": [
         "USD"
       ],
       "region": "cn",
