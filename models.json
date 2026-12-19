@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-19T19:32:12.271984+00:00",
-  "count": 1453,
+  "generated_at": "2026-12-19T22:47:44.854591+00:00",
+  "count": 1454,
   "models": [
     {
       "id": "active-speaker-detection",
@@ -4619,6 +4619,7 @@
       "description": "Cohere retrieval model for long-context chat and enterprise RAG workflows",
       "release_date": "2024-08-30",
       "sources": [
+        "hf",
         "litellm",
         "models.dev",
         "models.dev-api",
@@ -4626,20 +4627,20 @@
       ],
       "confidence": {
         "context": {
-          "level": "low",
-          "confidence": 0.4016,
+          "level": "verified",
+          "confidence": 0.99,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 2
+          "n_sources": 3
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4016,
+          "confidence": 0.4128,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 2
+          "n_sources": 3
         },
-        "overall": 0.4016,
+        "overall": 0.4128,
         "level": "low"
       }
     },
@@ -18867,15 +18868,15 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7874,
-          "n_sources": 25
+          "agreement": 0.7666,
+          "n_sources": 26
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
           "agreement": 0.9161,
-          "n_sources": 17
+          "n_sources": 18
         },
         "overall": 1.0,
         "level": "verified"
@@ -23298,6 +23299,56 @@
       "exact": {
         "context": 1048576,
         "max_output": 65536
+      }
+    },
+    {
+      "id": "glm-5.3-flash-ultrafast",
+      "vendor": "zhipuai",
+      "name": "glm-5.3-flash-ultrafast",
+      "aliases": [
+        "glm-5.3-flash-ultrafast"
+      ],
+      "context": 1024000,
+      "max_output": null,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tool_call": true,
+        "structured_output": true,
+        "vision": true
+      },
+      "price": null,
+      "kind": "chat",
+      "description": null,
+      "release_date": null,
+      "sources": [
+        "litellm"
+      ],
+      "confidence": {
+        "context": {
+          "level": "medium",
+          "confidence": 0.51,
+          "source": "consensus",
+          "agreement": 1.0,
+          "n_sources": 1
+        },
+        "max_output": {
+          "level": "unknown",
+          "confidence": 0.0,
+          "source": "none"
+        },
+        "overall": 0.51,
+        "level": "medium"
+      },
+      "exact": {
+        "context": 1048576
       }
     },
     {
@@ -42711,9 +42762,9 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5478,
+          "confidence": 0.546,
           "source": "consensus",
-          "agreement": 0.8718,
+          "agreement": 0.8695,
           "n_sources": 16
         },
         "max_output": {
@@ -42723,7 +42774,7 @@
           "agreement": 0.8379,
           "n_sources": 15
         },
-        "overall": 0.5478,
+        "overall": 0.546,
         "level": "medium"
       },
       "exact": {
@@ -42897,10 +42948,10 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4296,
+          "confidence": 0.4246,
           "source": "consensus",
-          "agreement": 0.6809,
-          "n_sources": 24
+          "agreement": 0.6754,
+          "n_sources": 23
         },
         "max_output": {
           "level": "low",
