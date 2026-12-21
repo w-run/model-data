@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-21T14:21:22.988667+00:00",
+  "generated_at": "2026-12-21T22:51:47.164717+00:00",
   "count": 30,
   "vendors": [
     {
@@ -51,7 +51,7 @@
       ],
       "website": "https://openai.com",
       "api_docs": "https://developers.openai.com/api/docs/models",
-      "model_count": 207,
+      "model_count": 209,
       "currencies": [
         "USD"
       ],
@@ -75,7 +75,7 @@
       ],
       "website": "https://ai.google",
       "api_docs": "https://ai.google.dev/gemini-api/docs/models",
-      "model_count": 164,
+      "model_count": 163,
       "currencies": [
         "USD"
       ],
@@ -165,7 +165,7 @@
       ],
       "website": "https://www.deepseek.com",
       "api_docs": "https://api-docs.deepseek.com/quick_start/pricing",
-      "model_count": 62,
+      "model_count": 63,
       "currencies": [
         "CNY",
         "USD"
@@ -218,7 +218,7 @@
       ],
       "website": "https://www.anthropic.com",
       "api_docs": "https://platform.claude.com/docs/en/models/overview",
-      "model_count": 45,
+      "model_count": 47,
       "currencies": [
         "USD"
       ],
@@ -421,6 +421,33 @@
       "source": "manual"
     },
     {
+      "id": "baidu",
+      "name": "百度",
+      "aliases": [
+        "baidu",
+        "baidu-ai",
+        "baidu-wenxin",
+        "ernie",
+        "qianfan",
+        "qianfan-ai",
+        "wenxin",
+        "千帆",
+        "文心",
+        "百度"
+      ],
+      "website": "https://cloud.baidu.com",
+      "api_docs": "https://cloud.baidu.com/doc/qianfan/index.html",
+      "model_count": 13,
+      "currencies": [
+        "USD"
+      ],
+      "region": "cn",
+      "cn": true,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
       "id": "tencent",
       "name": "腾讯",
       "aliases": [
@@ -491,33 +518,6 @@
       ],
       "region": "global",
       "cn": false,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
-      "id": "baidu",
-      "name": "百度",
-      "aliases": [
-        "baidu",
-        "baidu-ai",
-        "baidu-wenxin",
-        "ernie",
-        "qianfan",
-        "qianfan-ai",
-        "wenxin",
-        "千帆",
-        "文心",
-        "百度"
-      ],
-      "website": "https://cloud.baidu.com",
-      "api_docs": "https://cloud.baidu.com/doc/qianfan/index.html",
-      "model_count": 12,
-      "currencies": [
-        "USD"
-      ],
-      "region": "cn",
-      "cn": true,
       "own": false,
       "aggregator": false,
       "source": "manual"
