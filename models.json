@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-21T22:51:47.117127+00:00",
-  "count": 1460,
+  "generated_at": "2026-12-22T05:41:30.708805+00:00",
+  "count": 1462,
   "models": [
     {
       "id": "active-speaker-detection",
@@ -1364,7 +1364,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9882,
+          "agreement": 0.9881,
           "n_sources": 16
         },
         "overall": 1.0,
@@ -1583,19 +1583,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5465,
+          "confidence": 0.546,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5465,
+          "confidence": 0.546,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.5465,
+        "overall": 0.546,
         "level": "medium"
       }
     },
@@ -1723,11 +1723,11 @@
           {
             "over": 100000,
             "type": "context",
-            "input": 0.5,
-            "output": 2.5,
+            "input": 0.35,
+            "output": 1.75,
             "currency": "USD",
-            "cache_read": 0.05,
-            "cache_write": 0.63
+            "cache_read": 0.035,
+            "cache_write": 0.4375
           },
           {
             "over": 100001,
@@ -2444,7 +2444,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8865,
+          "agreement": 0.8864,
           "n_sources": 18
         },
         "max_output": {
@@ -2808,7 +2808,7 @@
           "level": "low",
           "confidence": 0.4646,
           "source": "consensus",
-          "agreement": 0.8602,
+          "agreement": 0.8604,
           "n_sources": 7
         },
         "max_output": {
@@ -2918,7 +2918,7 @@
     {
       "id": "claude-opus-5.6",
       "vendor": "anthropic",
-      "name": "Anthropic: Claude Opus 5.6",
+      "name": "Claude Opus Latest (Claude Opus 5.6)",
       "aliases": [
         "claude-opus-5.6",
         "claude-opus-5.6-20261221"
@@ -2928,6 +2928,7 @@
       "modalities": {
         "input": [
           "image",
+          "pdf",
           "text"
         ],
         "output": [
@@ -2965,20 +2966,20 @@
       ],
       "confidence": {
         "context": {
-          "level": "low",
-          "confidence": 0.4679,
+          "level": "medium",
+          "confidence": 0.5343,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 3
+          "n_sources": 4
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4679,
+          "confidence": 0.4831,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 3
+          "n_sources": 4
         },
-        "overall": 0.4679,
+        "overall": 0.4831,
         "level": "low"
       }
     },
@@ -3031,19 +3032,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5549,
+          "confidence": 0.5545,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5549,
+          "confidence": 0.5545,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.5549,
+        "overall": 0.5545,
         "level": "medium"
       }
     },
@@ -3173,9 +3174,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1829,
+          "confidence": 0.183,
           "source": "consensus",
-          "agreement": 0.3727,
+          "agreement": 0.3729,
           "n_sources": 4
         },
         "max_output": {
@@ -3185,7 +3186,7 @@
           "agreement": 0.6774,
           "n_sources": 2
         },
-        "overall": 0.1829,
+        "overall": 0.183,
         "level": "low"
       }
     },
@@ -3279,11 +3280,11 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 6.6,
-            "output": 24.75,
+            "input": 6.0,
+            "output": 22.5,
             "currency": "USD",
             "cache_read": 0.6,
-            "cache_write": 8.25
+            "cache_write": 7.5
           },
           {
             "over": 200001,
@@ -3321,9 +3322,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2984,
+          "confidence": 0.2983,
           "source": "consensus",
-          "agreement": 0.5129,
+          "agreement": 0.5128,
           "n_sources": 9
         },
         "max_output": {
@@ -3333,7 +3334,7 @@
           "agreement": 0.6355,
           "n_sources": 9
         },
-        "overall": 0.2984,
+        "overall": 0.2983,
         "level": "low"
       }
     },
@@ -3381,9 +3382,7 @@
             "type": "context",
             "input": 6.0,
             "output": 22.5,
-            "currency": "USD",
-            "cache_read": 0.6,
-            "cache_write": 7.5
+            "currency": "USD"
           }
         ],
         "multipliers": [
@@ -3414,14 +3413,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8498,
+          "agreement": 0.8497,
           "n_sources": 20
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9473,
+          "agreement": 0.9472,
           "n_sources": 19
         },
         "overall": 1.0,
@@ -3603,6 +3602,7 @@
       "modalities": {
         "input": [
           "image",
+          "pdf",
           "text"
         ],
         "output": [
@@ -3630,7 +3630,7 @@
         }
       },
       "kind": "chat",
-      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet model for everyday coding and knowledge work, with a 1M-token context window, adaptive thinking with adjustable effort, tool use, structured outputs, and image and PDF input.",
+      "description": "Balanced Claude model for coding, analysis, agent workflows, and cost control",
       "release_date": "2026-12-21",
       "sources": [
         "litellm",
@@ -3641,19 +3641,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4679,
+          "confidence": 0.4705,
           "source": "consensus",
-          "agreement": 1.0,
-          "n_sources": 3
+          "agreement": 0.8625,
+          "n_sources": 5
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4679,
+          "confidence": 0.398,
           "source": "consensus",
-          "agreement": 1.0,
-          "n_sources": 3
+          "agreement": 0.8226,
+          "n_sources": 5
         },
-        "overall": 0.4679,
+        "overall": 0.398,
         "level": "low"
       }
     },
@@ -4741,6 +4741,7 @@
       "description": "Cohere retrieval model for long-context chat and enterprise RAG workflows",
       "release_date": "2024-08-30",
       "sources": [
+        "hf",
         "litellm",
         "models.dev",
         "models.dev-api",
@@ -4748,20 +4749,20 @@
       ],
       "confidence": {
         "context": {
-          "level": "low",
-          "confidence": 0.4016,
+          "level": "verified",
+          "confidence": 0.99,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 2
+          "n_sources": 3
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4016,
+          "confidence": 0.4128,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 2
+          "n_sources": 3
         },
-        "overall": 0.4016,
+        "overall": 0.4128,
         "level": "low"
       }
     },
@@ -6117,7 +6118,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5432,
+          "confidence": 0.5425,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
@@ -6127,7 +6128,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.5432,
+        "overall": 0.5425,
         "level": "medium"
       },
       "exact": {
@@ -6179,9 +6180,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3228,
+          "confidence": 0.3218,
           "source": "consensus",
-          "agreement": 0.5462,
+          "agreement": 0.5457,
           "n_sources": 2
         },
         "max_output": {
@@ -6189,7 +6190,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.3228,
+        "overall": 0.3218,
         "level": "low"
       }
     },
@@ -6417,17 +6418,17 @@
           "level": "low",
           "confidence": 0.1857,
           "source": "consensus",
-          "agreement": 0.3132,
+          "agreement": 0.3133,
           "n_sources": 18
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1832,
+          "confidence": 0.1833,
           "source": "consensus",
-          "agreement": 0.3136,
+          "agreement": 0.3137,
           "n_sources": 15
         },
-        "overall": 0.1832,
+        "overall": 0.1833,
         "level": "low"
       },
       "exact": {
@@ -7457,8 +7458,8 @@
         "deepseek-v3-0324",
         "deepseek-v3-turbo"
       ],
-      "context": 160000,
-      "max_output": 16000,
+      "context": 128000,
+      "max_output": 8000,
       "modalities": {
         "input": [
           "text"
@@ -7513,24 +7514,23 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1901,
+          "confidence": 0.2141,
           "source": "consensus",
-          "agreement": 0.334,
+          "agreement": 0.3429,
           "n_sources": 16
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1901,
+          "confidence": 0.1891,
           "source": "consensus",
           "agreement": 0.3556,
-          "n_sources": 12
+          "n_sources": 11
         },
-        "overall": 0.1901,
+        "overall": 0.1891,
         "level": "low"
       },
       "exact": {
-        "context": 163840,
-        "max_output": 16384
+        "max_output": 8192
       }
     },
     {
@@ -7616,12 +7616,12 @@
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2703,
+          "confidence": 0.2697,
           "source": "consensus",
-          "agreement": 0.448,
+          "agreement": 0.4477,
           "n_sources": 10
         },
-        "overall": 0.2703,
+        "overall": 0.2697,
         "level": "low"
       },
       "exact": {
@@ -7733,9 +7733,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2659,
+          "confidence": 0.266,
           "source": "consensus",
-          "agreement": 0.5037,
+          "agreement": 0.5039,
           "n_sources": 6
         },
         "max_output": {
@@ -7745,7 +7745,7 @@
           "agreement": 1.0,
           "n_sources": 3
         },
-        "overall": 0.2659,
+        "overall": 0.266,
         "level": "low"
       },
       "exact": {
@@ -7883,7 +7883,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.4604,
+          "agreement": 0.4603,
           "n_sources": 17
         },
         "overall": 1.0,
@@ -7941,19 +7941,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2439,
+          "confidence": 0.2441,
           "source": "consensus",
-          "agreement": 0.4958,
+          "agreement": 0.4962,
           "n_sources": 6
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3311,
+          "confidence": 0.3314,
           "source": "consensus",
-          "agreement": 0.6159,
+          "agreement": 0.6164,
           "n_sources": 4
         },
-        "overall": 0.2439,
+        "overall": 0.2441,
         "level": "low"
       },
       "exact": {
@@ -8360,19 +8360,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5236,
+          "confidence": 0.5233,
           "source": "consensus",
           "agreement": 0.7779,
           "n_sources": 34
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4638,
+          "confidence": 0.4635,
           "source": "consensus",
           "agreement": 0.7048,
           "n_sources": 29
         },
-        "overall": 0.4638,
+        "overall": 0.4635,
         "level": "low"
       },
       "exact": {
@@ -8689,19 +8689,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5618,
+          "confidence": 0.5616,
           "source": "consensus",
           "agreement": 0.925,
           "n_sources": 9
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5745,
+          "confidence": 0.5739,
           "source": "consensus",
-          "agreement": 0.9133,
+          "agreement": 0.9132,
           "n_sources": 8
         },
-        "overall": 0.5618,
+        "overall": 0.5616,
         "level": "medium"
       },
       "exact": {
@@ -8993,7 +8993,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.815,
+          "agreement": 0.8149,
           "n_sources": 27
         },
         "overall": 1.0,
@@ -9325,7 +9325,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8267,
+          "agreement": 0.8321,
           "n_sources": 41
         },
         "max_output": {
@@ -9333,7 +9333,7 @@
           "confidence": 1.0,
           "source": "consensus",
           "agreement": 0.6562,
-          "n_sources": 37
+          "n_sources": 36
         },
         "overall": 1.0,
         "level": "verified"
@@ -9402,6 +9402,73 @@
         },
         "overall": 0.4675,
         "level": "low"
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017-ultrafast",
+      "vendor": "deepseek",
+      "name": "DeepSeek V4.1 Flash 1017 Ultrafast",
+      "aliases": [
+        "deepseek-v4.1-flash-1017-ultrafast"
+      ],
+      "context": 1024000,
+      "max_output": 384000,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tool_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "vision": true
+      },
+      "price": {
+        "unit": "USD/Mtok",
+        "input": 1.5,
+        "output": 6.0,
+        "cache_read": 0.03
+      },
+      "billing": {
+        "cache": {
+          "read": 0.03,
+          "read_currency": "USD"
+        }
+      },
+      "kind": "chat",
+      "description": "Fast DeepSeek model for efficient chat, coding help, and agent loops",
+      "release_date": "2026-11-06",
+      "sources": [
+        "litellm",
+        "models.dev",
+        "models.dev-api"
+      ],
+      "confidence": {
+        "context": {
+          "level": "low",
+          "confidence": 0.443,
+          "source": "consensus",
+          "agreement": 0.8169,
+          "n_sources": 4
+        },
+        "max_output": {
+          "level": "low",
+          "confidence": 0.3435,
+          "source": "consensus",
+          "agreement": 0.6389,
+          "n_sources": 4
+        },
+        "overall": 0.3435,
+        "level": "low"
+      },
+      "exact": {
+        "context": 1048576,
+        "max_output": 393216
       }
     },
     {
@@ -9859,7 +9926,7 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2767,
+          "confidence": 0.2764,
           "source": "consensus",
           "agreement": 0.4918,
           "n_sources": 3
@@ -9871,7 +9938,7 @@
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.2767,
+        "overall": 0.2764,
         "level": "low"
       }
     },
@@ -10132,19 +10199,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4901,
+          "confidence": 0.4888,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4901,
+          "confidence": 0.4888,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.4901,
+        "overall": 0.4888,
         "level": "low"
       },
       "exact": {
@@ -10188,19 +10255,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.6097,
+        "overall": 0.6084,
         "level": "medium"
       }
     },
@@ -10242,19 +10309,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.6097,
+        "overall": 0.6084,
         "level": "medium"
       }
     },
@@ -10317,19 +10384,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5386,
+          "confidence": 0.538,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.5386,
+        "overall": 0.538,
         "level": "medium"
       }
     },
@@ -11570,10 +11637,8 @@
       "max_output": null,
       "modalities": {
         "input": [
-          "audio",
           "image",
-          "text",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -11739,19 +11804,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3084,
+          "confidence": 0.3085,
           "source": "consensus",
-          "agreement": 0.5187,
+          "agreement": 0.5188,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2144,
+          "confidence": 0.2145,
           "source": "consensus",
-          "agreement": 0.3989,
+          "agreement": 0.399,
           "n_sources": 8
         },
-        "overall": 0.2144,
+        "overall": 0.2145,
         "level": "low"
       }
     },
@@ -11898,14 +11963,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9547,
+          "agreement": 0.9548,
           "n_sources": 9
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9473,
+          "agreement": 0.9474,
           "n_sources": 9
         },
         "overall": 1.0,
@@ -12236,9 +12301,7 @@
             "type": "context",
             "input": 2.5,
             "output": 15.0,
-            "currency": "USD",
-            "cache_read": 0.62,
-            "cache_write": 4.75
+            "currency": "USD"
           },
           {
             "over": 200001,
@@ -12480,9 +12543,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 0.07,
-            "output": 0.43,
-            "currency": "USD"
+            "input": 0.5,
+            "output": 3.0,
+            "currency": "USD",
+            "cache_read": 0.05
           }
         ],
         "multipliers": [
@@ -12520,7 +12584,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8935,
+          "agreement": 0.8934,
           "n_sources": 14
         },
         "max_output": {
@@ -12816,10 +12880,8 @@
       "max_output": 64000,
       "modalities": {
         "input": [
-          "audio",
           "image",
-          "text",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -12848,8 +12910,7 @@
             "type": "context",
             "input": 4.0,
             "output": 18.0,
-            "currency": "USD",
-            "cache_read": 0.4
+            "currency": "USD"
           }
         ]
       },
@@ -13452,8 +13513,7 @@
             "input": 4.0,
             "output": 18.0,
             "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 9.0
+            "cache_read": 0.4
           },
           {
             "over": 200001,
@@ -13695,7 +13755,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8483,
+          "agreement": 0.8484,
           "n_sources": 15
         },
         "max_output": {
@@ -13797,9 +13857,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3959,
+          "confidence": 0.396,
           "source": "consensus",
-          "agreement": 0.7279,
+          "agreement": 0.728,
           "n_sources": 6
         },
         "max_output": {
@@ -13809,7 +13869,7 @@
           "agreement": 0.8533,
           "n_sources": 6
         },
-        "overall": 0.3959,
+        "overall": 0.396,
         "level": "low"
       },
       "exact": {
@@ -13934,9 +13994,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3557,
+          "confidence": 0.3558,
           "source": "consensus",
-          "agreement": 0.654,
+          "agreement": 0.6542,
           "n_sources": 7
         },
         "max_output": {
@@ -13946,7 +14006,7 @@
           "agreement": 0.8514,
           "n_sources": 7
         },
-        "overall": 0.3557,
+        "overall": 0.3558,
         "level": "low"
       },
       "exact": {
@@ -14151,9 +14211,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3103,
+          "confidence": 0.3104,
           "source": "consensus",
-          "agreement": 0.5657,
+          "agreement": 0.5659,
           "n_sources": 8
         },
         "max_output": {
@@ -14163,7 +14223,7 @@
           "agreement": 0.7684,
           "n_sources": 8
         },
-        "overall": 0.3103,
+        "overall": 0.3104,
         "level": "low"
       },
       "exact": {
@@ -14420,7 +14480,7 @@
           "level": "low",
           "confidence": 0.3228,
           "source": "consensus",
-          "agreement": 0.5855,
+          "agreement": 0.5856,
           "n_sources": 7
         },
         "max_output": {
@@ -15207,19 +15267,19 @@
       ],
       "confidence": {
         "context": {
-          "level": "low",
-          "confidence": 0.4675,
+          "level": "medium",
+          "confidence": 0.595,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 1
+          "n_sources": 2
         },
         "max_output": {
           "level": "unknown",
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.4675,
-        "level": "low"
+        "overall": 0.595,
+        "level": "medium"
       },
       "exact": {
         "context": 262144
@@ -17000,19 +17060,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.6097,
+        "overall": 0.6084,
         "level": "medium"
       },
       "exact": {
@@ -17221,19 +17281,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3082,
+          "confidence": 0.3083,
           "source": "consensus",
-          "agreement": 0.5581,
+          "agreement": 0.5583,
           "n_sources": 12
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1998,
+          "confidence": 0.1999,
           "source": "consensus",
-          "agreement": 0.3517,
+          "agreement": 0.352,
           "n_sources": 12
         },
-        "overall": 0.1998,
+        "overall": 0.1999,
         "level": "low"
       },
       "exact": {
@@ -17407,7 +17467,6 @@
       "max_output": null,
       "modalities": {
         "input": [
-          "audio",
           "text"
         ],
         "output": [
@@ -17453,9 +17512,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3597,
+          "confidence": 0.3599,
           "source": "consensus",
-          "agreement": 0.5918,
+          "agreement": 0.5921,
           "n_sources": 4
         },
         "max_output": {
@@ -17465,7 +17524,7 @@
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.3597,
+        "overall": 0.3599,
         "level": "low"
       },
       "exact": {
@@ -17675,7 +17734,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9141,
+          "agreement": 0.9142,
           "n_sources": 15
         },
         "overall": 1.0,
@@ -20990,8 +21049,8 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.548,
-            "output": 1.644,
+            "input": 0.58,
+            "output": 1.72,
             "currency": "USD"
           }
         ]
@@ -21007,19 +21066,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3147,
+          "confidence": 0.3144,
           "source": "consensus",
-          "agreement": 0.5546,
+          "agreement": 0.5545,
           "n_sources": 7
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2469,
+          "confidence": 0.247,
           "source": "consensus",
-          "agreement": 0.4245,
+          "agreement": 0.4248,
           "n_sources": 7
         },
-        "overall": 0.2469,
+        "overall": 0.247,
         "level": "low"
       }
     },
@@ -21064,10 +21123,9 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.274,
-            "output": 0.822,
-            "currency": "USD",
-            "cache_read": 0.0548
+            "input": 0.29,
+            "output": 0.86,
+            "currency": "USD"
           }
         ],
         "multipliers": [
@@ -21105,7 +21163,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8636,
+          "agreement": 0.864,
           "n_sources": 11
         },
         "overall": 1.0,
@@ -21155,10 +21213,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.0437,
-            "output": 0.4367,
+            "input": 0.0,
+            "output": 0.0,
             "currency": "USD",
-            "cache_read": 0.0044
+            "cache_read": 0.0
           }
         ]
       },
@@ -21544,11 +21602,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.17927,
-            "output": 1.19516,
+            "input": 0.1747,
+            "output": 1.1645,
             "currency": "USD",
-            "cache_read": 0.03585,
-            "cache_write": 0.0
+            "cache_read": 0.0349
           }
         ]
       },
@@ -21567,7 +21624,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8716,
+          "agreement": 0.8717,
           "n_sources": 8
         },
         "max_output": {
@@ -21913,10 +21970,9 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.547946,
-            "output": 2.191784,
-            "currency": "USD",
-            "cache_read": 0.109589
+            "input": 0.572,
+            "output": 2.29,
+            "currency": "USD"
           }
         ],
         "multipliers": [
@@ -21972,7 +22028,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9059,
+          "agreement": 0.9061,
           "n_sources": 12
         },
         "overall": 1.0,
@@ -22059,7 +22115,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.566,
+          "agreement": 0.5662,
           "n_sources": 13
         },
         "overall": 0.963,
@@ -22275,11 +22331,9 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.89637,
-            "output": 3.28669,
-            "currency": "USD",
-            "cache_read": 0.22409,
-            "cache_write": 0.0
+            "input": 0.9,
+            "output": 3.2,
+            "currency": "USD"
           }
         ],
         "multipliers": [
@@ -22320,14 +22374,14 @@
           "level": "verified",
           "confidence": 0.963,
           "source": "consensus",
-          "agreement": 0.3951,
+          "agreement": 0.395,
           "n_sources": 18
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.5706,
+          "agreement": 0.5708,
           "n_sources": 16
         },
         "overall": 0.963,
@@ -22761,11 +22815,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 1.19516,
-            "output": 4.18306,
+            "input": 1.1709,
+            "output": 4.098,
             "currency": "USD",
-            "cache_read": 0.29879,
-            "cache_write": 0.0
+            "cache_read": 0.2927
           }
         ],
         "multipliers": [
@@ -22796,14 +22849,14 @@
           "level": "verified",
           "confidence": 0.963,
           "source": "consensus",
-          "agreement": 0.3814,
+          "agreement": 0.3815,
           "n_sources": 20
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.4368,
+          "agreement": 0.4369,
           "n_sources": 20
         },
         "overall": 0.963,
@@ -22920,7 +22973,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7447,
+          "agreement": 0.7449,
           "n_sources": 21
         },
         "overall": 1.0,
@@ -23189,14 +23242,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8013,
+          "agreement": 0.8014,
           "n_sources": 41
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6964,
+          "agreement": 0.6965,
           "n_sources": 33
         },
         "overall": 1.0,
@@ -23222,7 +23275,9 @@
       "modalities": {
         "input": [
           "image",
-          "text"
+          "pdf",
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -23300,14 +23355,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8334,
+          "agreement": 0.8346,
           "n_sources": 39
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.5773,
+          "agreement": 0.5774,
           "n_sources": 32
         },
         "overall": 1.0,
@@ -24059,10 +24114,9 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.986,
-            "output": 3.662004,
-            "currency": "USD",
-            "cache_read": 0.253402
+            "input": 1.1,
+            "output": 3.8,
+            "currency": "USD"
           }
         ]
       },
@@ -24081,7 +24135,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.755,
+          "agreement": 0.7551,
           "n_sources": 8
         },
         "max_output": {
@@ -24211,9 +24265,7 @@
       "max_output": 128000,
       "modalities": {
         "input": [
-          "image",
-          "text",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -24222,8 +24274,7 @@
       "capabilities": {
         "tool_call": true,
         "reasoning": true,
-        "structured_output": true,
-        "vision": true
+        "structured_output": true
       },
       "price": {
         "unit": "USD/Mtok",
@@ -26453,17 +26504,17 @@
           "level": "low",
           "confidence": 0.3754,
           "source": "consensus",
-          "agreement": 0.6454,
+          "agreement": 0.6455,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.334,
+          "confidence": 0.3342,
           "source": "consensus",
-          "agreement": 0.6102,
+          "agreement": 0.6104,
           "n_sources": 8
         },
-        "overall": 0.334,
+        "overall": 0.3342,
         "level": "low"
       }
     },
@@ -26695,19 +26746,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2759,
+          "confidence": 0.2762,
           "source": "consensus",
-          "agreement": 0.5376,
+          "agreement": 0.5382,
           "n_sources": 2
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2759,
+          "confidence": 0.2762,
           "source": "consensus",
-          "agreement": 0.5376,
+          "agreement": 0.5382,
           "n_sources": 2
         },
-        "overall": 0.2759,
+        "overall": 0.2762,
         "level": "low"
       }
     },
@@ -26841,19 +26892,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2924,
+          "confidence": 0.2923,
           "source": "consensus",
-          "agreement": 0.4956,
+          "agreement": 0.4957,
           "n_sources": 10
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2511,
+          "confidence": 0.2512,
           "source": "consensus",
-          "agreement": 0.4524,
+          "agreement": 0.4526,
           "n_sources": 10
         },
-        "overall": 0.2511,
+        "overall": 0.2512,
         "level": "low"
       }
     },
@@ -26977,19 +27028,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3669,
+          "confidence": 0.3668,
           "source": "consensus",
-          "agreement": 0.6307,
+          "agreement": 0.6308,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3103,
+          "confidence": 0.3105,
           "source": "consensus",
-          "agreement": 0.5669,
+          "agreement": 0.5672,
           "n_sources": 8
         },
-        "overall": 0.3103,
+        "overall": 0.3105,
         "level": "low"
       }
     },
@@ -28612,14 +28663,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8811,
+          "agreement": 0.881,
           "n_sources": 13
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8975,
+          "agreement": 0.8974,
           "n_sources": 12
         },
         "overall": 1.0,
@@ -28778,10 +28829,10 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 5.5,
-            "output": 24.75,
+            "input": 5.0,
+            "output": 22.5,
             "currency": "USD",
-            "cache_read": 0.55
+            "cache_read": 0.5
           }
         ],
         "multipliers": [
@@ -29150,7 +29201,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8373,
+          "agreement": 0.8372,
           "n_sources": 16
         },
         "max_output": {
@@ -29288,14 +29339,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8456,
+          "agreement": 0.8455,
           "n_sources": 14
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8653,
+          "agreement": 0.8652,
           "n_sources": 13
         },
         "overall": 1.0,
@@ -29410,7 +29461,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8072,
+          "agreement": 0.8073,
           "n_sources": 14
         },
         "max_output": {
@@ -29516,11 +29567,10 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 11.0,
-            "output": 49.5,
+            "input": 10.0,
+            "output": 45.0,
             "currency": "USD",
-            "cache_read": 1.1,
-            "cache_write": 11.0
+            "cache_read": 1.0
           }
         ],
         "multipliers": [
@@ -29899,8 +29949,8 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 51.912,
-            "output": 233.604,
+            "input": 60.0,
+            "output": 270.0,
             "currency": "USD"
           }
         ],
@@ -30170,11 +30220,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 0.44,
-            "output": 1.98,
+            "input": 0.4,
+            "output": 1.8,
             "currency": "USD",
-            "cache_read": 0.044,
-            "cache_write": 0.55
+            "cache_read": 0.04,
+            "cache_write": 0.5
           }
         ],
         "multipliers": [
@@ -30214,7 +30264,7 @@
           "level": "low",
           "confidence": 0.2166,
           "source": "consensus",
-          "agreement": 0.374,
+          "agreement": 0.3741,
           "n_sources": 14
         },
         "max_output": {
@@ -30383,11 +30433,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 8.8,
-            "output": 33.0,
+            "input": 10.0,
+            "output": 45.0,
             "currency": "USD",
-            "cache_read": 0.88,
-            "cache_write": 11.0
+            "cache_read": 1.0,
+            "cache_write": 12.5
           }
         ],
         "multipliers": [
@@ -30436,7 +30486,7 @@
           "level": "low",
           "confidence": 0.2414,
           "source": "consensus",
-          "agreement": 0.4291,
+          "agreement": 0.4292,
           "n_sources": 12
         },
         "max_output": {
@@ -30948,7 +30998,7 @@
           "level": "low",
           "confidence": 0.2865,
           "source": "consensus",
-          "agreement": 0.4973,
+          "agreement": 0.4974,
           "n_sources": 10
         },
         "max_output": {
@@ -31305,11 +31355,11 @@
           {
             "over": 272001,
             "type": "context",
-            "input": 0.4,
-            "output": 1.5,
+            "input": 0.2,
+            "output": 0.75,
             "currency": "USD",
-            "cache_read": 0.04,
-            "cache_write": 0.5
+            "cache_read": 0.02,
+            "cache_write": 0.25
           }
         ],
         "multipliers": [
@@ -31365,9 +31415,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2427,
+          "confidence": 0.2428,
           "source": "consensus",
-          "agreement": 0.4152,
+          "agreement": 0.4153,
           "n_sources": 14
         },
         "max_output": {
@@ -31377,7 +31427,7 @@
           "agreement": 0.6667,
           "n_sources": 9
         },
-        "overall": 0.2427,
+        "overall": 0.2428,
         "level": "low"
       }
     },
@@ -31711,20 +31761,20 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 4.8,
-            "output": 18.0,
+            "input": 1.6,
+            "output": 6.0,
             "currency": "USD",
-            "cache_read": 0.48,
-            "cache_write": 6.0
+            "cache_read": 0.16,
+            "cache_write": 2.0
           },
           {
             "over": 272001,
             "type": "context",
-            "input": 4.0,
-            "output": 15.0,
+            "input": 8.0,
+            "output": 30.0,
             "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 5.0
+            "cache_read": 0.8,
+            "cache_write": 10.0
           }
         ],
         "multipliers": [
@@ -31780,9 +31830,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2769,
+          "confidence": 0.277,
           "source": "consensus",
-          "agreement": 0.483,
+          "agreement": 0.4831,
           "n_sources": 11
         },
         "max_output": {
@@ -31792,7 +31842,7 @@
           "agreement": 0.844,
           "n_sources": 7
         },
-        "overall": 0.2769,
+        "overall": 0.277,
         "level": "low"
       }
     },
@@ -31944,11 +31994,11 @@
           {
             "over": 272000,
             "type": "context",
-            "input": 4.0,
-            "output": 15.0,
+            "input": 1.6,
+            "output": 6.0,
             "currency": "USD",
-            "cache_read": 0.2,
-            "cache_write": 5.0
+            "cache_read": 0.08,
+            "cache_write": 2.0
           },
           {
             "over": 272001,
@@ -32004,9 +32054,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2397,
+          "confidence": 0.2398,
           "source": "consensus",
-          "agreement": 0.4232,
+          "agreement": 0.4233,
           "n_sources": 10
         },
         "max_output": {
@@ -32016,7 +32066,7 @@
           "agreement": 0.6667,
           "n_sources": 8
         },
-        "overall": 0.2397,
+        "overall": 0.2398,
         "level": "low"
       }
     },
@@ -32243,19 +32293,18 @@
             "over": 272000,
             "type": "context",
             "input": 2.0,
-            "output": 7.5,
+            "output": 10.0,
             "currency": "USD",
-            "cache_read": 0.1,
-            "cache_write": 2.5
+            "cache_read": 0.1
           },
           {
             "over": 272001,
             "type": "context",
-            "input": 2.0,
-            "output": 7.5,
+            "input": 4.0,
+            "output": 15.0,
             "currency": "USD",
-            "cache_read": 0.1,
-            "cache_write": 2.5
+            "cache_read": 0.2,
+            "cache_write": 5.0
           }
         ],
         "multipliers": [
@@ -32293,9 +32342,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3606,
+          "confidence": 0.3607,
           "source": "consensus",
-          "agreement": 0.6325,
+          "agreement": 0.6326,
           "n_sources": 8
         },
         "max_output": {
@@ -32305,7 +32354,7 @@
           "agreement": 0.9459,
           "n_sources": 5
         },
-        "overall": 0.3606,
+        "overall": 0.3607,
         "level": "low"
       }
     },
@@ -32487,8 +32536,7 @@
             "input": 16.0,
             "output": 60.0,
             "currency": "USD",
-            "cache_read": 0.8,
-            "cache_write": 20.0
+            "cache_read": 0.8
           },
           {
             "over": 272001,
@@ -32535,9 +32583,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2865,
+          "confidence": 0.2866,
           "source": "consensus",
-          "agreement": 0.4825,
+          "agreement": 0.4826,
           "n_sources": 11
         },
         "max_output": {
@@ -32547,7 +32595,7 @@
           "agreement": 0.7273,
           "n_sources": 8
         },
-        "overall": 0.2865,
+        "overall": 0.2866,
         "level": "low"
       }
     },
@@ -32751,6 +32799,7 @@
         ]
       },
       "capabilities": {
+        "tool_call": true,
         "reasoning": true,
         "structured_output": true
       },
@@ -32776,19 +32825,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3176,
+          "confidence": 0.4568,
           "source": "consensus",
-          "agreement": 0.6471,
-          "n_sources": 2
+          "agreement": 0.8537,
+          "n_sources": 3
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3176,
+          "confidence": 0.4568,
           "source": "consensus",
-          "agreement": 0.6471,
-          "n_sources": 2
+          "agreement": 0.8537,
+          "n_sources": 3
         },
-        "overall": 0.3176,
+        "overall": 0.4568,
         "level": "low"
       }
     },
@@ -32838,17 +32887,16 @@
             "input": 4.0,
             "output": 15.0,
             "currency": "USD",
-            "cache_read": 0.2,
-            "cache_write": 5.0
+            "cache_read": 0.2
           },
           {
             "over": 272001,
             "type": "context",
-            "input": 4.0,
-            "output": 15.0,
+            "input": 8.0,
+            "output": 30.0,
             "currency": "USD",
-            "cache_read": 0.2,
-            "cache_write": 5.0
+            "cache_read": 0.4,
+            "cache_write": 10.0
           }
         ],
         "multipliers": [
@@ -32888,7 +32936,7 @@
           "level": "low",
           "confidence": 0.2516,
           "source": "consensus",
-          "agreement": 0.4413,
+          "agreement": 0.4414,
           "n_sources": 12
         },
         "max_output": {
@@ -33079,17 +33127,16 @@
             "input": 16.0,
             "output": 60.0,
             "currency": "USD",
-            "cache_read": 0.8,
-            "cache_write": 20.0
+            "cache_read": 0.8
           },
           {
             "over": 272001,
             "type": "context",
-            "input": 16.0,
-            "output": 60.0,
+            "input": 17.6,
+            "output": 66.0,
             "currency": "USD",
-            "cache_read": 0.8,
-            "cache_write": 20.0
+            "cache_read": 0.88,
+            "cache_write": 22.0
           }
         ],
         "multipliers": [
@@ -35304,19 +35351,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5047,
+          "confidence": 0.5022,
           "source": "consensus",
-          "agreement": 0.7954,
+          "agreement": 0.7921,
           "n_sources": 21
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5781,
+          "confidence": 0.5775,
           "source": "consensus",
           "agreement": 0.7586,
           "n_sources": 17
         },
-        "overall": 0.5047,
+        "overall": 0.5022,
         "level": "medium"
       },
       "exact": {
@@ -35560,19 +35607,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4776,
+          "confidence": 0.4774,
           "source": "consensus",
-          "agreement": 0.7659,
+          "agreement": 0.7658,
           "n_sources": 15
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5774,
+          "confidence": 0.5763,
           "source": "consensus",
-          "agreement": 0.7333,
+          "agreement": 0.7331,
           "n_sources": 14
         },
-        "overall": 0.4776,
+        "overall": 0.4774,
         "level": "low"
       },
       "exact": {
@@ -35720,9 +35767,9 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5418,
+          "confidence": 0.5419,
           "source": "consensus",
-          "agreement": 0.8866,
+          "agreement": 0.8869,
           "n_sources": 5
         },
         "max_output": {
@@ -35732,7 +35779,7 @@
           "agreement": 1.0,
           "n_sources": 4
         },
-        "overall": 0.5418,
+        "overall": 0.5419,
         "level": "medium"
       }
     },
@@ -36632,7 +36679,6 @@
       "modalities": {
         "input": [
           "image",
-          "pdf",
           "text"
         ],
         "output": [
@@ -37356,7 +37402,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.6069,
+          "confidence": 0.6067,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 4
@@ -37366,7 +37412,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.6069,
+        "overall": 0.6067,
         "level": "medium"
       }
     },
@@ -37520,14 +37566,14 @@
           "level": "verified",
           "confidence": 0.963,
           "source": "consensus",
-          "agreement": 0.5832,
+          "agreement": 0.5831,
           "n_sources": 9
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9069,
+          "agreement": 0.9068,
           "n_sources": 9
         },
         "overall": 0.963,
@@ -37584,11 +37630,10 @@
           {
             "over": 200000,
             "type": "context",
-            "input": 4.0,
-            "output": 12.0,
+            "input": 2.5,
+            "output": 5.0,
             "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 4.0
+            "cache_read": 0.4
           },
           {
             "over": 200001,
@@ -39142,8 +39187,7 @@
             "input": 2.5,
             "output": 5.0,
             "currency": "USD",
-            "cache_read": 0.4,
-            "cache_write": 2.5
+            "cache_read": 0.4
           },
           {
             "over": 200001,
@@ -39196,7 +39240,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.878,
+          "agreement": 0.8779,
           "n_sources": 14
         },
         "overall": 1.0,
@@ -39295,8 +39339,7 @@
             "input": 4.0,
             "output": 12.0,
             "currency": "USD",
-            "cache_read": 1.0,
-            "cache_write": 4.0
+            "cache_read": 0.6
           },
           {
             "over": 200001,
@@ -39428,8 +39471,7 @@
             "input": 4.0,
             "output": 12.0,
             "currency": "USD",
-            "cache_read": 1.0,
-            "cache_write": 4.0
+            "cache_read": 1.0
           },
           {
             "over": 200001,
@@ -40194,13 +40236,17 @@
       "max_output": null,
       "modalities": {
         "input": [
+          "audio",
+          "image",
           "text"
         ],
         "output": [
           "text"
         ]
       },
-      "capabilities": {},
+      "capabilities": {
+        "vision": true
+      },
       "price": null,
       "kind": "chat",
       "description": null,
@@ -40235,13 +40281,16 @@
       "max_output": null,
       "modalities": {
         "input": [
+          "image",
           "text"
         ],
         "output": [
           "text"
         ]
       },
-      "capabilities": {},
+      "capabilities": {
+        "vision": true
+      },
       "price": null,
       "kind": "chat",
       "description": null,
@@ -41397,19 +41446,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4948,
+          "confidence": 0.4946,
           "source": "consensus",
-          "agreement": 0.8348,
+          "agreement": 0.8347,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4187,
+          "confidence": 0.4184,
           "source": "consensus",
-          "agreement": 0.6864,
+          "agreement": 0.6863,
           "n_sources": 7
         },
-        "overall": 0.4187,
+        "overall": 0.4184,
         "level": "low"
       },
       "exact": {
@@ -41673,7 +41722,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5041,
+          "confidence": 0.5039,
           "source": "consensus",
           "agreement": 0.8488,
           "n_sources": 7
@@ -42487,9 +42536,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3885,
+          "confidence": 0.3882,
           "source": "consensus",
-          "agreement": 0.6776,
+          "agreement": 0.6775,
           "n_sources": 5
         },
         "max_output": {
@@ -42667,19 +42716,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4302,
+          "confidence": 0.43,
           "source": "consensus",
           "agreement": 0.812,
           "n_sources": 6
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2645,
+          "confidence": 0.2636,
           "source": "consensus",
-          "agreement": 0.3841,
+          "agreement": 0.3836,
           "n_sources": 6
         },
-        "overall": 0.2645,
+        "overall": 0.2636,
         "level": "low"
       },
       "exact": {
@@ -42816,12 +42865,12 @@
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2171,
+          "confidence": 0.2169,
           "source": "consensus",
           "agreement": 0.3426,
           "n_sources": 12
         },
-        "overall": 0.2171,
+        "overall": 0.2169,
         "level": "low"
       },
       "exact": {
@@ -42910,7 +42959,7 @@
           "level": "low",
           "confidence": 0.4413,
           "source": "consensus",
-          "agreement": 0.7256,
+          "agreement": 0.7258,
           "n_sources": 17
         },
         "max_output": {
@@ -43039,19 +43088,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3974,
+          "confidence": 0.3975,
           "source": "consensus",
-          "agreement": 0.6769,
+          "agreement": 0.677,
           "n_sources": 16
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2826,
+          "confidence": 0.2823,
           "source": "consensus",
-          "agreement": 0.4542,
+          "agreement": 0.454,
           "n_sources": 11
         },
-        "overall": 0.2826,
+        "overall": 0.2823,
         "level": "low"
       },
       "exact": {
@@ -43235,19 +43284,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5411,
+          "confidence": 0.541,
           "source": "consensus",
-          "agreement": 0.8586,
+          "agreement": 0.8587,
           "n_sources": 17
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5614,
+          "confidence": 0.5609,
           "source": "consensus",
-          "agreement": 0.8377,
+          "agreement": 0.8376,
           "n_sources": 15
         },
-        "overall": 0.5411,
+        "overall": 0.541,
         "level": "medium"
       },
       "exact": {
@@ -43421,19 +43470,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4296,
+          "confidence": 0.4334,
           "source": "consensus",
-          "agreement": 0.6836,
+          "agreement": 0.689,
           "n_sources": 23
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1842,
+          "confidence": 0.1843,
           "source": "consensus",
-          "agreement": 0.2979,
+          "agreement": 0.298,
           "n_sources": 19
         },
-        "overall": 0.1842,
+        "overall": 0.1843,
         "level": "low"
       },
       "exact": {
@@ -43748,6 +43797,62 @@
       "exact": {
         "context": 1048576,
         "max_output": 131072
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "vendor": "moonshotai",
+      "name": "kimi-k3.2-flash",
+      "aliases": [
+        "kimi-k3.2-flash"
+      ],
+      "context": null,
+      "max_output": null,
+      "modalities": {
+        "input": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "capabilities": {
+        "tool_call": true,
+        "reasoning": true,
+        "structured_output": true,
+        "vision": true
+      },
+      "price": null,
+      "billing": {
+        "cache": {
+          "read": 0.0,
+          "read_currency": "USD",
+          "write": 0.0,
+          "write_currency": "USD"
+        }
+      },
+      "kind": "chat",
+      "description": null,
+      "release_date": "2026-12-22",
+      "sources": [
+        "models.dev",
+        "models.dev-api"
+      ],
+      "confidence": {
+        "context": {
+          "level": "unknown",
+          "confidence": 0.0,
+          "source": "none"
+        },
+        "max_output": {
+          "level": "unknown",
+          "confidence": 0.0,
+          "source": "none"
+        },
+        "overall": 0.0,
+        "level": "unknown"
       }
     },
     {
@@ -45066,7 +45171,7 @@
           "level": "verified",
           "confidence": 0.927,
           "source": "consensus",
-          "agreement": 0.5267,
+          "agreement": 0.5269,
           "n_sources": 5
         },
         "max_output": {
@@ -45260,7 +45365,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5151,
+          "confidence": 0.5146,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
@@ -45270,7 +45375,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.5151,
+        "overall": 0.5146,
         "level": "medium"
       }
     },
@@ -46499,19 +46604,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4794,
+          "confidence": 0.4793,
           "source": "consensus",
-          "agreement": 0.8009,
+          "agreement": 0.801,
           "n_sources": 13
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5248,
+          "confidence": 0.5239,
           "source": "consensus",
-          "agreement": 0.7861,
+          "agreement": 0.7858,
           "n_sources": 10
         },
-        "overall": 0.4794,
+        "overall": 0.4793,
         "level": "low"
       },
       "exact": {
@@ -47099,19 +47204,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3546,
+          "confidence": 0.3544,
           "source": "consensus",
-          "agreement": 0.6544,
+          "agreement": 0.6543,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3035,
+          "confidence": 0.3025,
           "source": "consensus",
-          "agreement": 0.417,
+          "agreement": 0.4165,
           "n_sources": 7
         },
-        "overall": 0.3035,
+        "overall": 0.3025,
         "level": "low"
       },
       "exact": {
@@ -47378,19 +47483,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5092,
+          "confidence": 0.5089,
           "source": "consensus",
           "agreement": 0.8232,
           "n_sources": 18
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4568,
+          "confidence": 0.4564,
           "source": "consensus",
           "agreement": 0.7384,
           "n_sources": 12
         },
-        "overall": 0.4568,
+        "overall": 0.4564,
         "level": "low"
       },
       "exact": {
@@ -48088,19 +48193,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.353,
+          "confidence": 0.3526,
           "source": "consensus",
-          "agreement": 0.5255,
+          "agreement": 0.5254,
           "n_sources": 7
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2232,
+          "confidence": 0.2233,
           "source": "consensus",
-          "agreement": 0.3734,
+          "agreement": 0.3735,
           "n_sources": 7
         },
-        "overall": 0.2232,
+        "overall": 0.2233,
         "level": "low"
       },
       "exact": {
@@ -48424,19 +48529,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1984,
+          "confidence": 0.1985,
           "source": "consensus",
-          "agreement": 0.3229,
+          "agreement": 0.323,
           "n_sources": 8
         },
         "max_output": {
           "level": "unknown",
           "confidence": 0.0,
           "source": "none",
-          "agreement": 0.3138,
+          "agreement": 0.314,
           "n_sources": 5
         },
-        "overall": 0.1984,
+        "overall": 0.1985,
         "level": "low"
       },
       "exact": {
@@ -53153,19 +53258,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1633,
+          "confidence": 0.1629,
           "source": "consensus",
-          "agreement": 0.2658,
+          "agreement": 0.2656,
           "n_sources": 7
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2019,
+          "confidence": 0.2012,
           "source": "consensus",
-          "agreement": 0.2967,
+          "agreement": 0.2963,
           "n_sources": 5
         },
-        "overall": 0.1633,
+        "overall": 0.1629,
         "level": "low"
       }
     },
@@ -53294,19 +53399,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2456,
+          "confidence": 0.2457,
           "source": "consensus",
-          "agreement": 0.4639,
+          "agreement": 0.4641,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3082,
+          "confidence": 0.3083,
           "source": "consensus",
-          "agreement": 0.5999,
+          "agreement": 0.6001,
           "n_sources": 7
         },
-        "overall": 0.2456,
+        "overall": 0.2457,
         "level": "low"
       },
       "exact": {
@@ -53405,8 +53510,8 @@
       "capabilities": {},
       "price": {
         "unit": "USD/Mtok",
-        "input": 0.14,
-        "output": 0.28
+        "input": 0.25,
+        "output": 0.8
       },
       "kind": "chat",
       "description": null,
@@ -54238,14 +54343,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.4738,
+          "agreement": 0.4737,
           "n_sources": 12
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6003,
+          "agreement": 0.6002,
           "n_sources": 12
         },
         "overall": 1.0,
@@ -54591,7 +54696,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7917,
+          "agreement": 0.7918,
           "n_sources": 17
         },
         "overall": 0.963,
@@ -54712,7 +54817,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6168,
+          "agreement": 0.6167,
           "n_sources": 18
         },
         "max_output": {
@@ -54778,10 +54883,10 @@
           {
             "over": 512000,
             "type": "context",
-            "input": 0.6,
-            "output": 2.4,
+            "input": 0.63055,
+            "output": 2.522198,
             "currency": "USD",
-            "cache_read": 0.12
+            "cache_read": 0.12611
           },
           {
             "over": 524288,
@@ -54830,7 +54935,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6636,
+          "agreement": 0.6635,
           "n_sources": 26
         },
         "max_output": {
@@ -54988,7 +55093,7 @@
           "level": "verified",
           "confidence": 0.963,
           "source": "consensus",
-          "agreement": 0.1657,
+          "agreement": 0.1658,
           "n_sources": 17
         },
         "max_output": {
@@ -55841,19 +55946,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2451,
+          "confidence": 0.2452,
           "source": "consensus",
-          "agreement": 0.4772,
+          "agreement": 0.4773,
           "n_sources": 7
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2351,
+          "confidence": 0.2352,
           "source": "consensus",
-          "agreement": 0.4409,
+          "agreement": 0.4412,
           "n_sources": 7
         },
-        "overall": 0.2351,
+        "overall": 0.2352,
         "level": "low"
       }
     },
@@ -56916,7 +57021,7 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3133,
+          "confidence": 0.3132,
           "source": "consensus",
           "agreement": 0.5028,
           "n_sources": 11
@@ -56928,7 +57033,7 @@
           "agreement": 0.4489,
           "n_sources": 11
         },
-        "overall": 0.3133,
+        "overall": 0.3132,
         "level": "low"
       },
       "exact": {
@@ -57074,9 +57179,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.293,
+          "confidence": 0.2925,
           "source": "consensus",
-          "agreement": 0.4479,
+          "agreement": 0.4477,
           "n_sources": 7
         },
         "max_output": {
@@ -57086,7 +57191,7 @@
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.293,
+        "overall": 0.2925,
         "level": "low"
       },
       "exact": {
@@ -57546,12 +57651,12 @@
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2306,
+          "confidence": 0.2302,
           "source": "consensus",
-          "agreement": 0.406,
+          "agreement": 0.4057,
           "n_sources": 8
         },
-        "overall": 0.2306,
+        "overall": 0.2302,
         "level": "low"
       },
       "exact": {
@@ -57682,19 +57787,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4148,
+          "confidence": 0.4149,
           "source": "consensus",
-          "agreement": 0.7634,
+          "agreement": 0.7636,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.216,
+          "confidence": 0.2161,
           "source": "consensus",
-          "agreement": 0.4418,
+          "agreement": 0.442,
           "n_sources": 8
         },
-        "overall": 0.216,
+        "overall": 0.2161,
         "level": "low"
       },
       "exact": {
@@ -58244,7 +58349,7 @@
         "mistral-small-3.2-24b-instruct-2506"
       ],
       "context": 128000,
-      "max_output": 32000,
+      "max_output": 16000,
       "modalities": {
         "input": [
           "image",
@@ -58296,7 +58401,6 @@
       "description": "Efficient Mistral model for fast chat, extraction, and production assistants",
       "release_date": "2025-06-20",
       "sources": [
-        "litellm",
         "models.dev",
         "models.dev-api",
         "openrouter"
@@ -58304,23 +58408,23 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4388,
+          "confidence": 0.4132,
           "source": "consensus",
-          "agreement": 0.8231,
-          "n_sources": 7
+          "agreement": 0.7739,
+          "n_sources": 6
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4743,
+          "confidence": 0.2805,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 5
+          "n_sources": 4
         },
-        "overall": 0.4388,
+        "overall": 0.2805,
         "level": "low"
       },
       "exact": {
-        "max_output": 32768
+        "max_output": 16384
       }
     },
     {
@@ -58374,15 +58478,15 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.9279,
-          "n_sources": 10
+          "agreement": 0.836,
+          "n_sources": 11
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8526,
-          "n_sources": 10
+          "agreement": 0.7519,
+          "n_sources": 11
         },
         "overall": 1.0,
         "level": "verified"
@@ -58998,7 +59102,6 @@
       "max_output": 4000,
       "modalities": {
         "input": [
-          "pdf",
           "text"
         ],
         "output": [
@@ -59689,7 +59792,8 @@
             "input": 0.3,
             "output": 1.5,
             "currency": "USD",
-            "cache_read": 0.012
+            "cache_read": 0.012,
+            "cache_write": 0.0
           },
           {
             "over": 200001,
@@ -60778,19 +60882,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3317,
+          "confidence": 0.3318,
           "source": "consensus",
-          "agreement": 0.6646,
+          "agreement": 0.6648,
           "n_sources": 6
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3257,
+          "confidence": 0.326,
           "source": "consensus",
-          "agreement": 0.6242,
+          "agreement": 0.6247,
           "n_sources": 5
         },
-        "overall": 0.3257,
+        "overall": 0.326,
         "level": "low"
       },
       "exact": {
@@ -61052,9 +61156,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2283,
+          "confidence": 0.2284,
           "source": "consensus",
-          "agreement": 0.4603,
+          "agreement": 0.4605,
           "n_sources": 6
         },
         "max_output": {
@@ -61064,7 +61168,7 @@
           "agreement": 0.5417,
           "n_sources": 4
         },
-        "overall": 0.2283,
+        "overall": 0.2284,
         "level": "low"
       },
       "exact": {
@@ -61209,7 +61313,7 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3941,
+          "confidence": 0.3939,
           "source": "consensus",
           "agreement": 0.5739,
           "n_sources": 14
@@ -61352,7 +61456,6 @@
       "max_output": 32000,
       "modalities": {
         "input": [
-          "image",
           "text"
         ],
         "output": [
@@ -61361,8 +61464,7 @@
       },
       "capabilities": {
         "reasoning": true,
-        "open_weights": true,
-        "vision": true
+        "open_weights": true
       },
       "price": {
         "unit": "USD/Mtok",
@@ -61509,19 +61611,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3104,
+          "confidence": 0.31,
           "source": "consensus",
-          "agreement": 0.458,
+          "agreement": 0.4578,
           "n_sources": 9
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2813,
+          "confidence": 0.2816,
           "source": "consensus",
-          "agreement": 0.4427,
+          "agreement": 0.4431,
           "n_sources": 8
         },
-        "overall": 0.2813,
+        "overall": 0.2816,
         "level": "low"
       },
       "exact": {
@@ -61757,19 +61859,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5282,
+          "confidence": 0.5273,
           "source": "consensus",
-          "agreement": 0.7975,
+          "agreement": 0.7973,
           "n_sources": 5
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3974,
+          "confidence": 0.3977,
           "source": "consensus",
-          "agreement": 0.6444,
+          "agreement": 0.6449,
           "n_sources": 5
         },
-        "overall": 0.3974,
+        "overall": 0.3977,
         "level": "low"
       },
       "exact": {
@@ -62015,19 +62117,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4901,
+          "confidence": 0.4888,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4901,
+          "confidence": 0.4888,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.4901,
+        "overall": 0.4888,
         "level": "low"
       },
       "exact": {
@@ -62166,7 +62268,7 @@
           "level": "verified",
           "confidence": 0.97,
           "source": "consensus",
-          "agreement": 0.6579,
+          "agreement": 0.6574,
           "n_sources": 2
         },
         "max_output": {
@@ -66315,7 +66417,8 @@
             "input": 0.087,
             "output": 0.861,
             "currency": "USD",
-            "cache_read": 0.005
+            "cache_read": 0.0174,
+            "cache_write": 0.10875
           },
           {
             "over": 256000,
@@ -66323,7 +66426,8 @@
             "input": 0.173,
             "output": 1.721,
             "currency": "USD",
-            "cache_read": 0.005
+            "cache_read": 0.0346,
+            "cache_write": 0.21625
           }
         ]
       },
@@ -66341,14 +66445,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6265,
+          "agreement": 0.6261,
           "n_sources": 7
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7434,
+          "agreement": 0.7431,
           "n_sources": 5
         },
         "overall": 1.0,
@@ -66553,19 +66657,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.6097,
+        "overall": 0.6084,
         "level": "medium"
       },
       "exact": {
@@ -67256,14 +67360,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6962,
+          "agreement": 0.6961,
           "n_sources": 6
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6409,
+          "agreement": 0.6407,
           "n_sources": 6
         },
         "overall": 1.0,
@@ -67485,7 +67589,7 @@
           "level": "verified",
           "confidence": 0.99,
           "source": "consensus",
-          "agreement": 0.8548,
+          "agreement": 0.8546,
           "n_sources": 4
         },
         "max_output": {
@@ -67594,7 +67698,8 @@
             "input": 0.345,
             "output": 2.868,
             "currency": "USD",
-            "cache_read": 0.069
+            "cache_read": 0.069,
+            "cache_write": 0.43125
           },
           {
             "over": 256000,
@@ -67602,7 +67707,8 @@
             "input": 0.689,
             "output": 6.881,
             "currency": "USD",
-            "cache_read": 0.138
+            "cache_read": 0.1378,
+            "cache_write": 0.86125
           }
         ]
       },
@@ -67621,14 +67727,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6421,
+          "agreement": 0.6418,
           "n_sources": 10
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7406,
+          "agreement": 0.7403,
           "n_sources": 8
         },
         "overall": 1.0,
@@ -68100,7 +68206,7 @@
           "level": "high",
           "confidence": 0.873,
           "source": "consensus",
-          "agreement": 0.5049,
+          "agreement": 0.5054,
           "n_sources": 2
         },
         "max_output": {
@@ -68194,6 +68300,7 @@
       "max_output": 32000,
       "modalities": {
         "input": [
+          "image",
           "text"
         ],
         "output": [
@@ -68202,7 +68309,8 @@
       },
       "capabilities": {
         "tool_call": true,
-        "reasoning": true
+        "reasoning": true,
+        "vision": true
       },
       "price": {
         "unit": "CNY/Mtok",
@@ -69127,19 +69235,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.6097,
+        "overall": 0.6084,
         "level": "medium"
       },
       "exact": {
@@ -69988,17 +70096,17 @@
           "level": "low",
           "confidence": 0.3688,
           "source": "consensus",
-          "agreement": 0.6485,
+          "agreement": 0.6486,
           "n_sources": 7
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2889,
+          "confidence": 0.2884,
           "source": "consensus",
-          "agreement": 0.5025,
+          "agreement": 0.5022,
           "n_sources": 5
         },
-        "overall": 0.2889,
+        "overall": 0.2884,
         "level": "low"
       },
       "exact": {
@@ -70047,17 +70155,17 @@
           "level": "low",
           "confidence": 0.419,
           "source": "consensus",
-          "agreement": 0.7685,
+          "agreement": 0.7686,
           "n_sources": 5
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.407,
+          "confidence": 0.4064,
           "source": "consensus",
-          "agreement": 0.708,
+          "agreement": 0.7077,
           "n_sources": 5
         },
-        "overall": 0.407,
+        "overall": 0.4064,
         "level": "low"
       },
       "exact": {
@@ -70433,7 +70541,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5491,
+          "confidence": 0.549,
           "source": "consensus",
           "agreement": 0.9252,
           "n_sources": 6
@@ -70443,7 +70551,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.5491,
+        "overall": 0.549,
         "level": "medium"
       },
       "exact": {
@@ -70966,9 +71074,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2893,
+          "confidence": 0.2891,
           "source": "consensus",
-          "agreement": 0.5038,
+          "agreement": 0.5037,
           "n_sources": 8
         },
         "max_output": {
@@ -70976,7 +71084,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.2893,
+        "overall": 0.2891,
         "level": "low"
       }
     },
@@ -71139,7 +71247,7 @@
           "level": "low",
           "confidence": 0.3886,
           "source": "consensus",
-          "agreement": 0.6557,
+          "agreement": 0.6558,
           "n_sources": 10
         },
         "max_output": {
@@ -71250,19 +71358,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3538,
+          "confidence": 0.3536,
           "source": "consensus",
-          "agreement": 0.6318,
+          "agreement": 0.6317,
           "n_sources": 6
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.357,
+          "confidence": 0.3559,
           "source": "consensus",
-          "agreement": 0.5246,
+          "agreement": 0.5241,
           "n_sources": 5
         },
-        "overall": 0.3538,
+        "overall": 0.3536,
         "level": "low"
       }
     },
@@ -71353,9 +71461,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2667,
+          "confidence": 0.2668,
           "source": "consensus",
-          "agreement": 0.4953,
+          "agreement": 0.4955,
           "n_sources": 11
         },
         "max_output": {
@@ -71365,7 +71473,7 @@
           "agreement": 0.5417,
           "n_sources": 8
         },
-        "overall": 0.2667,
+        "overall": 0.2668,
         "level": "low"
       },
       "exact": {
@@ -71694,19 +71802,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3071,
+          "confidence": 0.3069,
           "source": "consensus",
-          "agreement": 0.4922,
+          "agreement": 0.4921,
           "n_sources": 15
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2537,
+          "confidence": 0.2538,
           "source": "consensus",
-          "agreement": 0.4218,
+          "agreement": 0.422,
           "n_sources": 12
         },
-        "overall": 0.2537,
+        "overall": 0.2538,
         "level": "low"
       },
       "exact": {
@@ -71815,19 +71923,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2208,
+          "confidence": 0.2209,
           "source": "consensus",
-          "agreement": 0.4214,
+          "agreement": 0.4216,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3973,
+          "confidence": 0.3967,
           "source": "consensus",
-          "agreement": 0.661,
+          "agreement": 0.6607,
           "n_sources": 5
         },
-        "overall": 0.2208,
+        "overall": 0.2209,
         "level": "low"
       },
       "exact": {
@@ -71873,19 +71981,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3772,
+          "confidence": 0.3761,
           "source": "consensus",
-          "agreement": 0.5893,
+          "agreement": 0.5887,
           "n_sources": 2
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6097,
+          "confidence": 0.6084,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.3772,
+        "overall": 0.3761,
         "level": "low"
       }
     },
@@ -71975,19 +72083,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2826,
+          "confidence": 0.2824,
           "source": "consensus",
           "agreement": 0.4302,
           "n_sources": 15
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1923,
+          "confidence": 0.1916,
           "source": "consensus",
-          "agreement": 0.2689,
+          "agreement": 0.2685,
           "n_sources": 11
         },
-        "overall": 0.1923,
+        "overall": 0.1916,
         "level": "low"
       },
       "exact": {
@@ -72284,9 +72392,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2486,
+          "confidence": 0.2481,
           "source": "consensus",
-          "agreement": 0.3833,
+          "agreement": 0.383,
           "n_sources": 5
         },
         "max_output": {
@@ -72296,7 +72404,7 @@
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.2486,
+        "overall": 0.2481,
         "level": "low"
       }
     },
@@ -72523,14 +72631,14 @@
           "level": "low",
           "confidence": 0.2036,
           "source": "consensus",
-          "agreement": 0.4103,
+          "agreement": 0.4105,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3099,
+          "confidence": 0.3093,
           "source": "consensus",
-          "agreement": 0.5253,
+          "agreement": 0.525,
           "n_sources": 7
         },
         "overall": 0.2036,
@@ -72629,15 +72737,15 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 1.304348,
-            "output": 5.217391,
+            "input": 1.29,
+            "output": 5.15,
             "currency": "USD"
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 2.173913,
-            "output": 8.695652,
+            "input": 2.15,
+            "output": 8.58,
             "currency": "USD"
           }
         ],
@@ -72683,19 +72791,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2719,
+          "confidence": 0.272,
           "source": "consensus",
-          "agreement": 0.468,
+          "agreement": 0.4682,
           "n_sources": 9
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2105,
+          "confidence": 0.2107,
           "source": "consensus",
-          "agreement": 0.3717,
+          "agreement": 0.3721,
           "n_sources": 9
         },
-        "overall": 0.2105,
+        "overall": 0.2107,
         "level": "low"
       },
       "exact": {
@@ -72894,7 +73002,8 @@
             "input": 0.216,
             "output": 0.861,
             "currency": "USD",
-            "cache_read": 0.044
+            "cache_read": 0.0432,
+            "cache_write": 0.27
           },
           {
             "over": 128000,
@@ -72902,7 +73011,8 @@
             "input": 0.359,
             "output": 1.434,
             "currency": "USD",
-            "cache_read": 0.072
+            "cache_read": 0.0718,
+            "cache_write": 0.44875
           },
           {
             "over": 256000,
@@ -72910,7 +73020,8 @@
             "input": 0.717,
             "output": 3.584,
             "currency": "USD",
-            "cache_read": 0.144
+            "cache_read": 0.1434,
+            "cache_write": 0.89625
           }
         ]
       },
@@ -72929,14 +73040,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.571,
+          "agreement": 0.5707,
           "n_sources": 10
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.77,
+          "agreement": 0.7698,
           "n_sources": 8
         },
         "overall": 1.0,
@@ -73196,19 +73307,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4169,
+          "confidence": 0.4171,
           "source": "consensus",
-          "agreement": 0.7574,
+          "agreement": 0.7579,
           "n_sources": 3
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4169,
+          "confidence": 0.4171,
           "source": "consensus",
-          "agreement": 0.7574,
+          "agreement": 0.7579,
           "n_sources": 3
         },
-        "overall": 0.4169,
+        "overall": 0.4171,
         "level": "low"
       },
       "exact": {
@@ -73391,18 +73502,16 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 2.4,
-            "output": 12.0,
-            "currency": "USD",
-            "cache_read": 0.48
+            "input": 0.574,
+            "output": 2.294,
+            "currency": "USD"
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 3.0,
-            "output": 15.0,
-            "currency": "USD",
-            "cache_read": 0.6
+            "input": 1.004,
+            "output": 4.014,
+            "currency": "USD"
           }
         ]
       },
@@ -73544,19 +73653,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.323,
+          "confidence": 0.3232,
           "source": "consensus",
-          "agreement": 0.5868,
+          "agreement": 0.5871,
           "n_sources": 3
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.323,
+          "confidence": 0.3232,
           "source": "consensus",
-          "agreement": 0.5868,
+          "agreement": 0.5871,
           "n_sources": 3
         },
-        "overall": 0.323,
+        "overall": 0.3232,
         "level": "low"
       },
       "exact": {
@@ -73676,19 +73785,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3191,
+          "confidence": 0.3192,
           "source": "consensus",
-          "agreement": 0.5241,
+          "agreement": 0.5242,
           "n_sources": 14
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2745,
+          "confidence": 0.2747,
           "source": "consensus",
-          "agreement": 0.4833,
+          "agreement": 0.4835,
           "n_sources": 12
         },
-        "overall": 0.2745,
+        "overall": 0.2747,
         "level": "low"
       },
       "exact": {
@@ -73782,9 +73891,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2689,
+          "confidence": 0.2691,
           "source": "consensus",
-          "agreement": 0.4896,
+          "agreement": 0.4899,
           "n_sources": 7
         },
         "max_output": {
@@ -73794,7 +73903,7 @@
           "agreement": 0.7727,
           "n_sources": 5
         },
-        "overall": 0.2689,
+        "overall": 0.2691,
         "level": "low"
       },
       "exact": {
@@ -74298,7 +74407,7 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4354,
+          "confidence": 0.4353,
           "source": "consensus",
           "agreement": 0.7176,
           "n_sources": 12
@@ -74477,14 +74586,14 @@
           "level": "verified",
           "confidence": 0.97,
           "source": "consensus",
-          "agreement": 0.6772,
+          "agreement": 0.6767,
           "n_sources": 2
         },
         "max_output": {
           "level": "verified",
           "confidence": 0.97,
           "source": "consensus",
-          "agreement": 0.6772,
+          "agreement": 0.6767,
           "n_sources": 2
         },
         "overall": 0.97,
@@ -74564,9 +74673,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1814,
+          "confidence": 0.1815,
           "source": "consensus",
-          "agreement": 0.3275,
+          "agreement": 0.3276,
           "n_sources": 9
         },
         "max_output": {
@@ -74576,7 +74685,7 @@
           "agreement": 0.4483,
           "n_sources": 8
         },
-        "overall": 0.1814,
+        "overall": 0.1815,
         "level": "low"
       },
       "exact": {
@@ -74624,19 +74733,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2926,
+          "confidence": 0.2921,
           "source": "consensus",
-          "agreement": 0.5142,
+          "agreement": 0.5139,
           "n_sources": 4
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5432,
+          "confidence": 0.5425,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.2926,
+        "overall": 0.2921,
         "level": "low"
       }
     },
@@ -74680,9 +74789,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2247,
+          "confidence": 0.2248,
           "source": "consensus",
-          "agreement": 0.418,
+          "agreement": 0.4181,
           "n_sources": 5
         },
         "max_output": {
@@ -74692,7 +74801,7 @@
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.2247,
+        "overall": 0.2248,
         "level": "low"
       },
       "exact": {
@@ -74741,9 +74850,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2881,
+          "confidence": 0.2883,
           "source": "consensus",
-          "agreement": 0.5542,
+          "agreement": 0.5545,
           "n_sources": 3
         },
         "max_output": {
@@ -74753,7 +74862,7 @@
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.2881,
+        "overall": 0.2883,
         "level": "low"
       },
       "exact": {
@@ -74863,9 +74972,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.197,
+          "confidence": 0.1971,
           "source": "consensus",
-          "agreement": 0.3971,
+          "agreement": 0.3972,
           "n_sources": 8
         },
         "max_output": {
@@ -75054,7 +75163,8 @@
             "input": 0.216,
             "output": 2.151,
             "currency": "USD",
-            "cache_read": 0.044
+            "cache_read": 0.022,
+            "cache_write": 0.27
           },
           {
             "over": 128000,
@@ -75062,7 +75172,8 @@
             "input": 0.431,
             "output": 4.301,
             "currency": "USD",
-            "cache_read": 0.087
+            "cache_read": 0.043,
+            "cache_write": 0.539
           }
         ]
       },
@@ -75080,14 +75191,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6435,
+          "agreement": 0.6432,
           "n_sources": 7
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6148,
+          "agreement": 0.6145,
           "n_sources": 7
         },
         "overall": 1.0,
@@ -75376,8 +75487,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.2818,
-            "output": 2.2544,
+            "input": 0.287,
+            "output": 2.294,
             "currency": "USD"
           }
         ]
@@ -75397,14 +75508,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8038,
+          "agreement": 0.8039,
           "n_sources": 13
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8167,
+          "agreement": 0.8168,
           "n_sources": 12
         },
         "overall": 1.0,
@@ -75511,8 +75622,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.2536,
-            "output": 2.0288,
+            "input": 0.258,
+            "output": 2.064,
             "currency": "USD"
           }
         ],
@@ -75553,14 +75664,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8303,
+          "agreement": 0.8304,
           "n_sources": 13
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8754,
+          "agreement": 0.8755,
           "n_sources": 11
         },
         "overall": 1.0,
@@ -75582,9 +75693,7 @@
       "max_output": null,
       "modalities": {
         "input": [
-          "image",
-          "text",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -75593,8 +75702,7 @@
       "capabilities": {
         "tool_call": true,
         "reasoning": true,
-        "open_weights": true,
-        "vision": true
+        "open_weights": true
       },
       "price": {
         "unit": "USD/Mtok",
@@ -75676,8 +75784,7 @@
             "type": "context",
             "input": 0.229,
             "output": 1.835,
-            "currency": "USD",
-            "cache_read": 0.05
+            "currency": "USD"
           }
         ],
         "multipliers": [
@@ -75717,14 +75824,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8118,
+          "agreement": 0.8119,
           "n_sources": 14
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8682,
+          "agreement": 0.8683,
           "n_sources": 12
         },
         "overall": 1.0,
@@ -75781,8 +75888,8 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.411,
-            "output": 2.466,
+            "input": 0.43,
+            "output": 2.58,
             "currency": "USD"
           }
         ],
@@ -75823,14 +75930,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7521,
+          "agreement": 0.7522,
           "n_sources": 18
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7798,
+          "agreement": 0.7799,
           "n_sources": 16
         },
         "overall": 1.0,
@@ -75901,6 +76008,7 @@
       "max_output": null,
       "modalities": {
         "input": [
+          "image",
           "text"
         ],
         "output": [
@@ -75936,19 +76044,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2962,
+          "confidence": 0.2963,
           "source": "consensus",
-          "agreement": 0.4967,
+          "agreement": 0.497,
           "n_sources": 3
         },
         "max_output": {
           "level": "unknown",
           "confidence": 0.0,
           "source": "none",
-          "agreement": 0.5445,
+          "agreement": 0.544,
           "n_sources": 2
         },
-        "overall": 0.2962,
+        "overall": 0.2963,
         "level": "low"
       },
       "exact": {
@@ -75967,7 +76075,8 @@
       "modalities": {
         "input": [
           "image",
-          "text"
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -75982,13 +76091,13 @@
       },
       "price": {
         "unit": "USD/Mtok",
-        "input": 0.073,
-        "output": 0.108,
-        "cache_read": 0.066
+        "input": 0.085,
+        "output": 0.125,
+        "cache_read": 0.0765
       },
       "billing": {
         "cache": {
-          "read": 0.066,
+          "read": 0.0765,
           "read_currency": "USD",
           "write": 0.1875,
           "write_currency": "USD"
@@ -76038,7 +76147,7 @@
           "level": "low",
           "confidence": 0.3073,
           "source": "consensus",
-          "agreement": 0.5544,
+          "agreement": 0.5545,
           "n_sources": 9
         },
         "max_output": {
@@ -76129,19 +76238,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2203,
+          "confidence": 0.2204,
           "source": "consensus",
-          "agreement": 0.392,
+          "agreement": 0.3921,
           "n_sources": 8
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.1926,
+          "confidence": 0.1927,
           "source": "consensus",
-          "agreement": 0.3613,
+          "agreement": 0.3614,
           "n_sources": 7
         },
-        "overall": 0.1926,
+        "overall": 0.1927,
         "level": "low"
       },
       "exact": {
@@ -76782,15 +76891,15 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.287,
+            "input": 0.29,
             "output": 1.72,
             "currency": "USD"
           },
           {
             "over": 256000,
             "type": "context",
-            "input": 0.573,
-            "output": 3.44,
+            "input": 0.5,
+            "output": 3.0,
             "currency": "USD"
           },
           {
@@ -76826,7 +76935,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8189,
+          "agreement": 0.8187,
           "n_sources": 10
         },
         "overall": 1.0,
@@ -77229,7 +77338,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7505,
+          "agreement": 0.7506,
           "n_sources": 22
         },
         "max_output": {
@@ -77344,11 +77453,9 @@
           {
             "over": 256000,
             "type": "context",
-            "input": 0.676,
-            "output": 4.056,
-            "currency": "USD",
-            "cache_read": 0.0676,
-            "cache_write": 0.845
+            "input": 1.0,
+            "output": 4.0,
+            "currency": "USD"
           },
           {
             "over": 262144,
@@ -77375,14 +77482,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.6378,
+          "agreement": 0.6376,
           "n_sources": 14
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8431,
+          "agreement": 0.8429,
           "n_sources": 12
         },
         "overall": 1.0,
@@ -77488,7 +77595,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5251,
+          "confidence": 0.5244,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 2
@@ -77500,7 +77607,7 @@
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.5251,
+        "overall": 0.5244,
         "level": "medium"
       },
       "exact": {
@@ -77576,14 +77683,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.5879,
+          "agreement": 0.5878,
           "n_sources": 18
         },
         "max_output": {
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8433,
+          "agreement": 0.8432,
           "n_sources": 13
         },
         "overall": 1.0,
@@ -77698,18 +77805,18 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.083,
-            "output": 0.33,
+            "input": 0.1,
+            "output": 0.4,
             "currency": "USD",
-            "cache_read": 0.017
+            "cache_read": 0.02
           },
           {
             "over": 256000,
             "type": "context",
-            "input": 0.165,
-            "output": 0.66,
+            "input": 0.2,
+            "output": 0.8,
             "currency": "USD",
-            "cache_read": 0.033
+            "cache_read": 0.04
           }
         ]
       },
@@ -77726,19 +77833,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2646,
+          "confidence": 0.2644,
           "source": "consensus",
-          "agreement": 0.4242,
+          "agreement": 0.424,
           "n_sources": 9
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2968,
+          "confidence": 0.2965,
           "source": "consensus",
-          "agreement": 0.4825,
+          "agreement": 0.4823,
           "n_sources": 8
         },
-        "overall": 0.2646,
+        "overall": 0.2644,
         "level": "low"
       },
       "exact": {
@@ -77877,7 +77984,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.5939,
+          "agreement": 0.5938,
           "n_sources": 19
         },
         "max_output": {
@@ -78143,10 +78250,10 @@
           {
             "over": 256000,
             "type": "context",
-            "input": 0.826,
-            "output": 3.301,
+            "input": 1.06,
+            "output": 4.25,
             "currency": "USD",
-            "cache_read": 0.116
+            "cache_read": 0.21
           },
           {
             "over": 262144,
@@ -78173,7 +78280,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.694,
+          "agreement": 0.6939,
           "n_sources": 18
         },
         "max_output": {
@@ -78307,7 +78414,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.7118,
+          "agreement": 0.7116,
           "n_sources": 15
         },
         "max_output": {
@@ -78402,14 +78509,14 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.5654,
+          "agreement": 0.5593,
           "n_sources": 32
         },
         "max_output": {
           "level": "low",
           "confidence": 0.2193,
           "source": "consensus",
-          "agreement": 0.3316,
+          "agreement": 0.3317,
           "n_sources": 26
         },
         "overall": 0.2193,
@@ -79053,9 +79160,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1503,
+          "confidence": 0.1504,
           "source": "consensus",
-          "agreement": 0.2888,
+          "agreement": 0.2889,
           "n_sources": 13
         },
         "max_output": {
@@ -79065,7 +79172,7 @@
           "agreement": 0.4,
           "n_sources": 9
         },
-        "overall": 0.1503,
+        "overall": 0.1504,
         "level": "low"
       },
       "exact": {
@@ -79122,9 +79229,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2543,
+          "confidence": 0.2545,
           "source": "consensus",
-          "agreement": 0.3625,
+          "agreement": 0.3628,
           "n_sources": 3
         },
         "max_output": {
@@ -79134,7 +79241,7 @@
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.2543,
+        "overall": 0.2545,
         "level": "low"
       }
     },
@@ -79252,9 +79359,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.235,
+          "confidence": 0.2348,
           "source": "consensus",
-          "agreement": 0.3798,
+          "agreement": 0.3797,
           "n_sources": 15
         },
         "max_output": {
@@ -79264,7 +79371,7 @@
           "agreement": 0.4071,
           "n_sources": 14
         },
-        "overall": 0.235,
+        "overall": 0.2348,
         "level": "low"
       },
       "exact": {
@@ -79459,9 +79566,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.2215,
+          "confidence": 0.2216,
           "source": "consensus",
-          "agreement": 0.3917,
+          "agreement": 0.3919,
           "n_sources": 7
         },
         "max_output": {
@@ -79471,7 +79578,7 @@
           "agreement": 0.55,
           "n_sources": 5
         },
-        "overall": 0.2215,
+        "overall": 0.2216,
         "level": "low"
       },
       "exact": {
@@ -79754,7 +79861,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.4774,
+          "agreement": 0.4773,
           "n_sources": 20
         },
         "max_output": {
@@ -80355,8 +80462,7 @@
       "modalities": {
         "input": [
           "image",
-          "text",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -80384,18 +80490,18 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.72328,
-            "output": 3.6164,
+            "input": 0.67,
+            "output": 3.36,
             "currency": "USD",
-            "cache_read": 0.144656
+            "cache_read": 0.14
           },
           {
             "over": 128000,
             "type": "context",
-            "input": 1.4466,
-            "output": 7.233,
+            "input": 1.34,
+            "output": 6.71,
             "currency": "USD",
-            "cache_read": 0.28932
+            "cache_read": 0.27
           }
         ]
       },
@@ -80410,19 +80516,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.425,
+          "confidence": 0.4248,
           "source": "consensus",
           "agreement": 0.687,
           "n_sources": 7
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3575,
+          "confidence": 0.357,
           "source": "consensus",
-          "agreement": 0.5687,
+          "agreement": 0.5686,
           "n_sources": 7
         },
-        "overall": 0.3575,
+        "overall": 0.357,
         "level": "low"
       }
     },
@@ -80535,10 +80641,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.135616,
-            "output": 0.813696,
+            "input": 0.13,
+            "output": 0.76,
             "currency": "USD",
-            "cache_read": 0.027123
+            "cache_read": 0.03
           },
           {
             "over": 32768,
@@ -80551,10 +80657,10 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.271232,
-            "output": 1.627392,
+            "input": 0.25,
+            "output": 1.51,
             "currency": "USD",
-            "cache_read": 0.054246
+            "cache_read": 0.05
           },
           {
             "over": 131072,
@@ -80578,19 +80684,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3695,
+          "confidence": 0.3694,
           "source": "consensus",
-          "agreement": 0.7133,
+          "agreement": 0.7134,
           "n_sources": 5
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2345,
+          "confidence": 0.2343,
           "source": "consensus",
           "agreement": 0.5199,
           "n_sources": 5
         },
-        "overall": 0.2345,
+        "overall": 0.2343,
         "level": "low"
       },
       "exact": {
@@ -80642,10 +80748,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.060274,
-            "output": 0.60274,
+            "input": 0.06,
+            "output": 0.56,
             "currency": "USD",
-            "cache_read": 0.012055
+            "cache_read": 0.02
           },
           {
             "over": 32768,
@@ -80658,10 +80764,10 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 0.120548,
-            "output": 1.20548,
+            "input": 0.12,
+            "output": 1.12,
             "currency": "USD",
-            "cache_read": 0.02411
+            "cache_read": 0.03
           },
           {
             "over": 131072,
@@ -80685,19 +80791,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3739,
+          "confidence": 0.3738,
           "source": "consensus",
-          "agreement": 0.7133,
+          "agreement": 0.7134,
           "n_sources": 6
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2373,
+          "confidence": 0.2371,
           "source": "consensus",
           "agreement": 0.5199,
           "n_sources": 6
         },
-        "overall": 0.2373,
+        "overall": 0.2371,
         "level": "low"
       },
       "exact": {
@@ -80747,10 +80853,10 @@
           {
             "over": 32000,
             "type": "context",
-            "input": 0.7436,
-            "output": 3.718,
+            "input": 0.67,
+            "output": 3.36,
             "currency": "USD",
-            "cache_read": 0.14872
+            "cache_read": 0.14
           },
           {
             "over": 32768,
@@ -80763,10 +80869,10 @@
           {
             "over": 128000,
             "type": "context",
-            "input": 1.4872,
-            "output": 7.436,
+            "input": 1.34,
+            "output": 6.71,
             "currency": "USD",
-            "cache_read": 0.29744
+            "cache_read": 0.27
           },
           {
             "over": 131072,
@@ -80789,19 +80895,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4431,
+          "confidence": 0.443,
           "source": "consensus",
-          "agreement": 0.7645,
+          "agreement": 0.7647,
           "n_sources": 5
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.3226,
+          "confidence": 0.3224,
           "source": "consensus",
-          "agreement": 0.5742,
+          "agreement": 0.5743,
           "n_sources": 5
         },
-        "overall": 0.3226,
+        "overall": 0.3224,
         "level": "low"
       }
     },
@@ -80922,19 +81028,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3578,
+          "confidence": 0.3572,
           "source": "consensus",
-          "agreement": 0.581,
+          "agreement": 0.5807,
           "n_sources": 4
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4124,
+          "confidence": 0.4117,
           "source": "consensus",
-          "agreement": 0.6696,
+          "agreement": 0.6693,
           "n_sources": 4
         },
-        "overall": 0.3578,
+        "overall": 0.3572,
         "level": "low"
       },
       "exact": {
@@ -80993,9 +81099,7 @@
       "modalities": {
         "input": [
           "image",
-          "pdf",
-          "text",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -81153,7 +81257,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5151,
+          "confidence": 0.5146,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
@@ -81163,7 +81267,7 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.5151,
+        "overall": 0.5146,
         "level": "medium"
       }
     },
@@ -81779,19 +81883,19 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5395,
+          "confidence": 0.5382,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.5395,
+          "confidence": 0.5382,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.5395,
+        "overall": 0.5382,
         "level": "medium"
       },
       "exact": {
@@ -81967,9 +82071,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3909,
+          "confidence": 0.3912,
           "source": "consensus",
-          "agreement": 0.7964,
+          "agreement": 0.7969,
           "n_sources": 4
         },
         "max_output": {
@@ -81979,7 +82083,7 @@
           "agreement": 1.0,
           "n_sources": 1
         },
-        "overall": 0.3909,
+        "overall": 0.3912,
         "level": "low"
       }
     },
@@ -82287,9 +82391,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3334,
+          "confidence": 0.3336,
           "source": "consensus",
-          "agreement": 0.6695,
+          "agreement": 0.6698,
           "n_sources": 5
         },
         "max_output": {
@@ -82299,7 +82403,7 @@
           "agreement": 1.0,
           "n_sources": 2
         },
-        "overall": 0.3334,
+        "overall": 0.3336,
         "level": "low"
       }
     },
@@ -82842,19 +82946,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.4677,
+          "confidence": 0.4673,
           "source": "consensus",
-          "agreement": 0.7948,
+          "agreement": 0.7947,
           "n_sources": 4
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.4124,
+          "confidence": 0.4117,
           "source": "consensus",
-          "agreement": 0.6696,
+          "agreement": 0.6693,
           "n_sources": 4
         },
-        "overall": 0.4124,
+        "overall": 0.4117,
         "level": "low"
       },
       "exact": {
@@ -82925,12 +83029,12 @@
         },
         "max_output": {
           "level": "medium",
-          "confidence": 0.6384,
+          "confidence": 0.6377,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 7
         },
-        "overall": 0.6384,
+        "overall": 0.6377,
         "level": "medium"
       },
       "exact": {
@@ -83067,7 +83171,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5794,
+          "confidence": 0.5791,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 4
@@ -84478,7 +84582,7 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5177,
+          "confidence": 0.5173,
           "source": "consensus",
           "agreement": 1.0,
           "n_sources": 3
