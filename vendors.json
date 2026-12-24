@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-24T19:47:58.061499+00:00",
+  "generated_at": "2026-12-24T23:55:32.528188+00:00",
   "count": 30,
   "vendors": [
     {
@@ -51,7 +51,7 @@
       ],
       "website": "https://openai.com",
       "api_docs": "https://developers.openai.com/api/docs/models",
-      "model_count": 209,
+      "model_count": 210,
       "currencies": [
         "USD"
       ],
@@ -239,7 +239,7 @@
       ],
       "website": "https://www.nvidia.com",
       "api_docs": "https://docs.api.nvidia.com/nim/docs/introduction",
-      "model_count": 43,
+      "model_count": 45,
       "currencies": [
         "USD"
       ],
@@ -448,33 +448,6 @@
       "source": "manual"
     },
     {
-      "id": "baidu",
-      "name": "百度",
-      "aliases": [
-        "baidu",
-        "baidu-ai",
-        "baidu-wenxin",
-        "ernie",
-        "qianfan",
-        "qianfan-ai",
-        "wenxin",
-        "千帆",
-        "文心",
-        "百度"
-      ],
-      "website": "https://cloud.baidu.com",
-      "api_docs": "https://cloud.baidu.com/doc/qianfan/index.html",
-      "model_count": 13,
-      "currencies": [
-        "USD"
-      ],
-      "region": "cn",
-      "cn": true,
-      "own": false,
-      "aggregator": false,
-      "source": "manual"
-    },
-    {
       "id": "xiaomi",
       "name": "小米",
       "aliases": [
@@ -488,7 +461,7 @@
       ],
       "website": "https://platform.xiaomimimo.com",
       "api_docs": "https://platform.xiaomimimo.com/#/docs",
-      "model_count": 13,
+      "model_count": 14,
       "currencies": [
         "CNY",
         "USD"
@@ -512,12 +485,39 @@
       ],
       "website": "https://aws.amazon.com",
       "api_docs": "https://docs.aws.amazon.com/bedrock/",
-      "model_count": 12,
+      "model_count": 13,
       "currencies": [
         "USD"
       ],
       "region": "global",
       "cn": false,
+      "own": false,
+      "aggregator": false,
+      "source": "manual"
+    },
+    {
+      "id": "baidu",
+      "name": "百度",
+      "aliases": [
+        "baidu",
+        "baidu-ai",
+        "baidu-wenxin",
+        "ernie",
+        "qianfan",
+        "qianfan-ai",
+        "wenxin",
+        "千帆",
+        "文心",
+        "百度"
+      ],
+      "website": "https://cloud.baidu.com",
+      "api_docs": "https://cloud.baidu.com/doc/qianfan/index.html",
+      "model_count": 13,
+      "currencies": [
+        "USD"
+      ],
+      "region": "cn",
+      "cn": true,
       "own": false,
       "aggregator": false,
       "source": "manual"
