@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "generated_at": "2026-12-25T19:35:10.233968+00:00",
+  "generated_at": "2026-12-25T23:42:42.789697+00:00",
   "count": 1470,
   "models": [
     {
@@ -9472,7 +9472,7 @@
           "level": "verified",
           "confidence": 1.0,
           "source": "consensus",
-          "agreement": 0.8243,
+          "agreement": 0.8252,
           "n_sources": 43
         },
         "max_output": {
@@ -35775,9 +35775,9 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5128,
+          "confidence": 0.5105,
           "source": "consensus",
-          "agreement": 0.8097,
+          "agreement": 0.8066,
           "n_sources": 21
         },
         "max_output": {
@@ -35787,7 +35787,7 @@
           "agreement": 0.7586,
           "n_sources": 17
         },
-        "overall": 0.5128,
+        "overall": 0.5105,
         "level": "medium"
       },
       "exact": {
@@ -42222,6 +42222,7 @@
       "release_date": "2026-12-24",
       "sources": [
         "hf",
+        "litellm",
         "models.dev",
         "models.dev-api",
         "openrouter"
@@ -42229,10 +42230,10 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.392,
+          "confidence": 0.3446,
           "source": "consensus",
-          "agreement": 0.8037,
-          "n_sources": 4
+          "agreement": 0.6964,
+          "n_sources": 5
         },
         "max_output": {
           "level": "low",
@@ -42241,7 +42242,7 @@
           "agreement": 1.0,
           "n_sources": 3
         },
-        "overall": 0.392,
+        "overall": 0.3446,
         "level": "low"
       }
     },
@@ -43808,9 +43809,9 @@
       "confidence": {
         "context": {
           "level": "medium",
-          "confidence": 0.5396,
+          "confidence": 0.5378,
           "source": "consensus",
-          "agreement": 0.8587,
+          "agreement": 0.8561,
           "n_sources": 17
         },
         "max_output": {
@@ -43820,7 +43821,7 @@
           "agreement": 0.8373,
           "n_sources": 15
         },
-        "overall": 0.5396,
+        "overall": 0.5378,
         "level": "medium"
       },
       "exact": {
@@ -54090,7 +54091,10 @@
       "max_output": 32000,
       "modalities": {
         "input": [
-          "text"
+          "audio",
+          "image",
+          "text",
+          "video"
         ],
         "output": [
           "text"
@@ -54100,7 +54104,8 @@
         "tool_call": true,
         "reasoning": true,
         "structured_output": true,
-        "open_weights": true
+        "open_weights": true,
+        "vision": true
       },
       "price": {
         "unit": "USD/Mtok",
@@ -54118,7 +54123,6 @@
       "description": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
       "release_date": "2026-09-27",
       "sources": [
-        "hf",
         "models.dev",
         "models.dev-api",
         "openrouter"
@@ -54126,19 +54130,19 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.415,
+          "confidence": 0.255,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 2
+          "n_sources": 1
         },
         "max_output": {
           "level": "low",
-          "confidence": 0.2678,
+          "confidence": 0.255,
           "source": "consensus",
           "agreement": 1.0,
-          "n_sources": 2
+          "n_sources": 1
         },
-        "overall": 0.2678,
+        "overall": 0.255,
         "level": "low"
       },
       "exact": {
@@ -54153,7 +54157,7 @@
       "aliases": [
         "mimo-v2.6-flash-rl"
       ],
-      "context": 512000,
+      "context": 1024000,
       "max_output": null,
       "modalities": {
         "input": [
@@ -54166,8 +54170,8 @@
       "capabilities": {},
       "price": {
         "unit": "USD/Mtok",
-        "input": 0.25,
-        "output": 0.8
+        "input": 0.14,
+        "output": 0.28
       },
       "kind": "chat",
       "description": null,
@@ -54178,9 +54182,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.1926,
+          "confidence": 0.289,
           "source": "consensus",
-          "agreement": 0.3333,
+          "agreement": 0.5,
           "n_sources": 3
         },
         "max_output": {
@@ -54188,11 +54192,11 @@
           "confidence": 0.0,
           "source": "none"
         },
-        "overall": 0.1926,
+        "overall": 0.289,
         "level": "low"
       },
       "exact": {
-        "context": 524288
+        "context": 1048576
       }
     },
     {
@@ -71962,9 +71966,9 @@
       "confidence": {
         "context": {
           "level": "low",
-          "confidence": 0.3888,
+          "confidence": 0.3745,
           "source": "consensus",
-          "agreement": 0.6561,
+          "agreement": 0.635,
           "n_sources": 10
         },
         "max_output": {
@@ -71974,7 +71978,7 @@
           "agreement": 0.8358,
           "n_sources": 7
         },
-        "overall": 0.3888,
+        "overall": 0.3745,
         "level": "low"
       },
       "exact": {
